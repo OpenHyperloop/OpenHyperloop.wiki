@@ -14,6 +14,22 @@ More information:
 
 The OpenHyperloop project was created by serial entrepreneur Jeffrey Franklin to crowdsource the complete design specifications of the Hyperloop system by inviting engineers, architects, and system designers from around the world to contribute to this project and help design the Hyperloop system.
 
+Phases
+
+1. Establish basic specifications for each of the components (mostly done by Elon, just needs to be organized and formalized).
+
+2. Formalize full designs for each of the components (Elon implies he has some design files for these components he used for simulations, these would be a great starting point).  This also involves running computer simulations on the designs to ensure they will meet wind, earthquake, and stress guidelines.
+
+3. Fund the project (see [Business models](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Business-Models) for ideas I've had so far).
+
+4. Prototype the components and build a few 5 mile track segments to test speeds, bends, designs, etc.  Note: this also involves building the manufacturing facilities for the Hyperloop components and establishing the prefab assembly lines.
+
+5. Acquire building permits and land use permissions for building the pylons along the route.
+
+6. Construct the initial LA/SF track, pylons, pods and stations.
+
+7. Open the Hyperloop to the public.
+
 # Project Overview
 
 Elon proposed two possible designs for the Hyperloop:
