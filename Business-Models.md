@@ -1,16 +1,88 @@
 # Overview
 
-Elon originally proposed a per-rider ticket price of $20 one way with annual riders of 7.4m each way and the cost of the $6b construction amortized over 20 years.  Running basic calculations show that $20\*7.4m\*2\*20years = $6b.  This would only barely cover the construction costs, let alone the interest on that amount or the annual maintenance, personnel, etc involved with operating the Hyperloop for 20 years.  I suspect he plans on making up the difference with advertising or additional costs for freight and car traffic.
+Elon originally proposed a per-rider ticket price of $20 one way with annual riders of 7.4m each way and the cost of the $6b construction amortized over 20 years.  Running basic calculations show that $20 \* 7.4m \* 2 \* 20years = $6b.  This would only barely cover the construction costs, let alone the interest on that amount or the annual maintenance, personnel, etc involved with operating the Hyperloop for 20 years.  I suspect he plans on making up the difference with advertising or additional costs for freight and car traffic.
 
 # My Thoughts
 
 I have many ideas for monetizing this project and it would largely depend on what funded the construction.
+
+# Estimated Operating Expenses
+
+Right now, it's difficult to estimate the annual costs to operate and maintain the Hyperloop, so these are just projections.  Ideally, I would prefer to pay living wages of at least $30/hr (no minimum wage jobs), and everyone be full time (40hr/week).
+
+### Salaries
+
+In a worst case, I expect about 30 people to be working at a time in a Hyperloop terminal to handle crowd control, helping passengers, cleaning and providing security.  Over 3 shifts this is about 90 people per terminal so 180 people for both the LA and SF terminals.
+
+180 people \* 40hr/week \* 52week/yr \* $30/hr = $11.2m/yr for frontline team members
+
+Outside the station, I expect to have at least 20 maintenance personnel responsible for maintaining the operation of the tubes and pods.  These would be slightly more skilled jobs and would likely need to be paid more, so lets assume $50/hr.
+
+20 people \* 40hr/week \* 52week/yr \* $50/hr = $2m/yr for maintenance team members
+
+In the head office will be most of the management and R&D personnel which will be generally salaried at lets say $150,000/yr average and there will probably be at least 30 of them (C suite, accounting, R&D engineers, etc).
+
+30 people \* $150,000/yr = $4.5m/yr for management and R&D
+
+While this brings total salaries to about $18m/yr, they are usually only about 70% of the total cost of an employee after adding in our full benefits package, matching 401k, etc.
+
+$18m/yr / 70% = $25.7m/yr total salaries, compensation, and benefits
+
+### Equipment/Material costs
+
+While it's difficult to estimate maintenance costs for the Hyperloop, I'm guessing that it will be about $10,000 per mile per year per direction.  This assumes that in a given year the equivalent of about 20 tube sections would need to be replaced along the 380 mile route.
+
+$10,000/mi \* 350mi \* 2 directions = $7m/yr
+
+For pods, I think it's reasonable to assume we may have to replace about 5 pods per year entirely (note this may include fractions of a pod such as needing to re-upholstery seats within a pod, replacing an individual compressor within a pod, etc).
+
+5 pods per year \* $1.5m/pod = $7.5m/yr
+
+Maintaining the stations will require cleaning supplies, equipment repair, building maintenance, etc.  Maintenance costs of a building are about $0.50/sqft ([source](http://av8rdas.wordpress.com/2010/02/14/projecting-building-maintenance-costs/), but I'm not sure if those are annual numbers or monthly so assume monthly), so lets assume we have three 100,000 sqft facilities to include the home office as well.
+
+100,000sqft/facility \* 3 facilities \* $0.50/sqft \* 12mo/yr = $1.8m
+
+$7m + $7.5m + $1.8m = $16.3m/yr Total equipment and maintenance
+
+### Summary of Costs
+
+Salaries: $25.7m/yr
+
+Equipment/Maintenance: $16.3m/yr
+
+Total Annual Operational costs: $42m/yr
 
 ## Option A
 
 This idea would probably be the best thing to happen to the country since the creation of the Eisenhower Interstate system, which means it has an exactly 0% chance of ever happening.  It would be a $0.10/gallon federal tax added which would generate an estimated $20b/yr which would allow the construction of 500-1000 miles of Hyperloop every year.  Individuals would be able to ride the Hyperloop for free and the operating costs would be met via advertising, charging for freight, and charging for cars.  The advertising would be in the pods, stations and the ability to name a station similar to sports stadiums.
 
 This would allow people to travel all over the country quickly and for free without using any fossil fuels.  New York to LA would only be about 4hr total.  Imagine being stuck in cold Chicago and being only a quick 2hr trip down to sunny beaches of Miami.  Living in Denver and commuting to work in Los Angeles.  It would revolutionize how people thought about transportation in this country.  Want to see in a show in NY?  You could Hyperloop to NY, catch a matinee and be back home, all in one day.
+
+### Pricing
+
+Passengers: Free
+
+Freight: $2.00/mile  (Compared to current freight costs of about $2.55/mile, this will be a good savings, [source](http://www.freightrateindex.com/index_files/page0015.htm) )
+
+Cars: $0.75/mile (This is technically more expensive than driving, but depending on how long you will be at your destination, it could be much cheaper than renting a car+flight).
+
+Advertising: $4,000/mo for in-pod ads, $8,000/mo for station ads, $5m/yr to name a station.
+
+### Estimated Revenues
+
+In-Pod Advertising: 30 pods \* 40 ad spaces/pod \* $4,000/ad/mo \* 12mo/yr = $57.6m/yr
+
+Station Naming: 2 stations \* $5m/yr = $10m/yr
+
+Station Ads: 10 station ad locations/station \* 2 stations \* $8,000/ad/mo \* 12mo/yr = $1.9m/yr
+
+Freight: 10 pods/hr \* 24hr/day \* 365day/yr \* 350mi/pod \* $2.00/mi = $61.32m/yr
+
+Cars: 10 pods/hr \* 24hr/day \* 365day/yr \* 350mi/pod \* 3 cars/pod \* $0.75/car\*mi = $68.9m/yr
+
+Total: $ 199.72m/yr
+
+Given the above estimate of operating costs, we have a very healthy operating margin, and assuming the operating costs are off by a factor of 2, still gives us a 50% operating margin.
 
 ### Timeline
 
