@@ -114,6 +114,8 @@ This would be the largest crowdfunding operation even undertaken by a significan
 
 If the crowdfunding effort falls short, then we hopefully get as far as the initial prototyping and a few miles of test tracks to prove the technology, then use that success for funding the remainder or trying to get government interest on board.
 
+[Here](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Crowdfunding) are my current thoughts and plans for crowdfunding the Hyperloop.
+
 ## Option D
 
 Shop the idea around to other countries and see if they will be interested in bringing Hyperloop to their country.
@@ -135,4 +137,3 @@ Total Revenues: $693m/yr
 = Net Profit: $643m/yr
 
 Time to payoff $10b = $10,000m / $643m/yr = 15.5yrs (assuming no interest on the investment)
-
