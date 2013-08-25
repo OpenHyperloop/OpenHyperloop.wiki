@@ -8,7 +8,7 @@ More information:
 
 * The [Original PDF](https://github.com/OpenHyperloop/OpenHyperloop/tree/master/OriginalDocument)
 
-* The [markdown version of the PDF](Hyperloop-Alpha)
+* The [markdown version of the PDF](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Hyperloop-Alpha)
 
 # What is OpenHyperloop?
 
@@ -26,16 +26,28 @@ In my analysis, I think it's only worthwhile to pursue option number 2 since it 
 
 This wiki will have distilled thoughts and discussions on the Hyperloop and the corresponding GitHub [repository](https://github.com/OpenHyperloop/OpenHyperloop) just be a place for data files, CAD files, sketches, images, etc associated with this project.
 
+# Vision
+
+A nationwide subway system connecting major cities at first (and then minor cities).
+
+Elon originally proposed that this mode of transit would only make sense for less than 1000 miles before supersonic travel made more sense.  I disagree.  I believe the inflection point is closer to 4000 miles since air travel requires arriving at the airport at least 2-3 hours ahead of time (sorry Elon, we don't all have private jets we can just drive up and hop on).
+
+Consider:
+
+1. NY to LA via Hyperloop would be about 4hrs with no weather delays, no needing to get to the terminal 2-3 hours in advance, no waiting in lines to check luggage, etc.  This is also a sustainable means of transit since it runs entirely on solar.
+
+2. NY to LA via Mach 2 aircraft would take about 2hrs (wheels up to wheels down), but just having to get to the airport 2hrs ahead of time would negate that advantage leaving you still needing to plan on 4hrs for the entire trip, and maybe even more if you have to park your car far away and shuttle to the airport terminal.  Also, this trip would be subject to weather delays and burn tons (literally) of fossil fuels.
+
 # Hyperloop Components
 
 These pages detail my thoughts and analysis on the individual components and their deviation/clarification from Elons original plan:
 
-* [Tubes](Tubes)
+* [Tubes](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Tubes)
 
-* [Pylons](Pylons)
+* [Pylons](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Pylons)
 
-* [Pods](Pods)
+* [Pods](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Pods)
 
-* [Stations](Stations)
+* [Stations](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Stations)
 
-* [Business Models](Business-Models)
+* [Business Models](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Business-Models)
