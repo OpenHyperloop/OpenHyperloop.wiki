@@ -1,0 +1,27 @@
+# Original Design
+
+Elon originally proposed tubes that are shaped to the path and run the entire span of the 100ft spacing between the pylons and are welded at the junction.
+
+# My Design
+
+I propose tubes that are manufactured straight and only 50ft long with bolted connections between the tubes.  The tubes would have a square faceplate at each end for the bolted connection.  Bends in the line will be accomplished during the spacing between the tubes.  A rubber-like material will be placed between each tube about 1in thick so the tube can handle earth movements easily without a rigid weld.  This rubber material will be wedge shaped on bends so one side could be 1in and the other side would be up to 4in thick for a very tight bend radius, and generally much less for larger bend radii.
+
+## Advantages
+
+* Single type of tube would allow faster manufacturing
+
+* Easier to assembly line the production of the tubes
+
+* Each tube would be interchangeable, so if one needed to be replaced/repaired, it would be easy to stockpile a few extra tubes without having to remanufacture one at a specific bend radius.
+
+* Easier to transport since standard trucks can already handle 50ft long loads, allowing easier offsite prefab. 
+
+* Faster installation since securing a few bolts around the tube would be a lot faster than having to weld it in place.
+
+## Disadvantages
+
+* Possibly a bumpier ride on the corners since the turn becomes segmented instead of smooth, however, it should be mitigated somewhat because the riders are already on a cushion of air and the bends are very small and very close together.
+
+# Other thoughts
+
+The original design had no 'Y' concept in the tubes allowing turn offs or switching to other tracks.  I propose a 500ft straight section with a tube bending off to an opening that is adjacent to the standard opening.  This would allow rerouting passengers to other lines if a section of tube needs replacement or repair.
