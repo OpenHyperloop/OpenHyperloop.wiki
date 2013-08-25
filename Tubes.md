@@ -6,6 +6,16 @@ Elon originally proposed tubes that are shaped to the path and run the entire sp
 
 I propose tubes that are manufactured straight and only 50ft long with bolted connections between the tubes.  The tubes would have a square faceplate at each end for the bolted connection.  Bends in the line will be accomplished during the spacing between the tubes.  A rubber-like material will be placed between each tube about 1in thick so the tube can handle earth movements easily without a rigid weld.  This rubber material will be wedge shaped on bends so one side could be 1in and the other side would be up to 4in thick for a very tight bend radius, and generally much less for larger bend radii.
 
+Tube would also have locking connections at the top and bottom to connect with additional rows of tubes vertically.  These connections would connect to the pylons on the bottom and to the solar panels on the top.  The width of the solar panels would have to be increased for each row of tubes added.
+
+Elon estimates tube widths at about 11ft on the outside, which is wider than standard trucks will allow, so the tube would be prefabs in two halfs so no extrawide load permits would be required for transportation and  just bolted together onsite.
+
+The tubes can be either:
+
+1. Bolted together on the ground for the entire span between the pylons and then crane lifted up to the pylons
+
+2. Crane lifted one by one by being bolted on to the end of an existing tube already attached to the pylons
+
 ## Advantages
 
 * Single type of tube would allow faster manufacturing
