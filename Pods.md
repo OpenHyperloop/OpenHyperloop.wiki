@@ -12,6 +12,8 @@ The interior cabin of the passenger pods should have a lavatory and snack/drink 
 
 The seat width and pitch are designed to be similar to first class airline seats.
 
+The standard first class seat pitches and widths are 38" and 21" (respectively, [source](http://www.seatguru.com/charts/shorthaul_first_class.php)), so a row of 14 seats is 44ft long and 3 wide is 5.3ft and considering the Elon describes the pod as being about 7.3ft wide, that leaves 2ft for an aisle to the back.
+
 ## Passenger Doors
 
 Elon proposed vertical/wing doors on the pods, however, if there were an emergency evacuation of the pod while still in the tube, these doors would not be able to open.  So I propose using sliding doors on the pods.
