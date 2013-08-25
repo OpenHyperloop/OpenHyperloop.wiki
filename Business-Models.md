@@ -10,6 +10,8 @@ I have many ideas for monetizing this project and it would largely depend on wha
 
 Right now, it's difficult to estimate the annual costs to operate and maintain the Hyperloop, so these are just projections.  Ideally, I would prefer to pay living wages of at least $30/hr (no minimum wage jobs), and everyone be full time (40hr/week).
 
+Also, keep in mind that energy costs will be zero since it will be self powered by solar.
+
 ### Salaries
 
 In a worst case, I expect about 30 people to be working at a time in a Hyperloop terminal to handle crowd control, helping passengers, cleaning and providing security.  Over 3 shifts this is about 90 people per terminal so 180 people for both the LA and SF terminals.
@@ -99,3 +101,38 @@ Given the above estimate of operating costs, we have a very healthy operating ma
 * Lobbies in the following industries would be opposed to this and fight it tooth and nail: Airlines, Railroads, Road Construction, Oil/Gas, Hotels (since people would need fewer overnight stays), Car Manufacturers, etc to name a few.  All of these are very powerful and very involved in [protectionism](http://en.wikipedia.org/wiki/Protectionism) to preserve their business models.
 
 * Lack of proven technologies (more on that later)
+
+## Option B
+
+This is basically the same as Option A, but taking it to each individual state.  Asking for a $0.10/gallon tax at the state level (maybe more depending on the estimated revenues from that state), and then committing to building as many miles of Hyperloop that tax will permit in that state.  General construction estimates are at about $20m/mile.  This will probably be easier in some states like California, and harder in other states like Texas.
+
+## Option C
+
+Crowdfund the estimated $10b necessary to build the initial manufacturing facilities, test tracks and the final LA/SF line of the Hyperloop and use that as proof of the viability of the technology and business model, then go to the federal/states as in Option A and B to fund construction of future Hyperloops.
+
+This would be the largest crowdfunding operation even undertaken by a significant order of magnitude.  The largest crowdfunding effort so far was only about $30m, so this is about 300x more.
+
+If the crowdfunding effort falls short, then we hopefully get as far as the initial prototyping and a few miles of test tracks to prove the technology, then use that success for funding the remainder or trying to get government interest on board.
+
+## Option D
+
+Shop the idea around to other countries and see if they will be interested in bringing Hyperloop to their country.
+
+## Option E
+
+Seek private investors.  This is less desirable since they will want to be paid back and with a profit necessitating charging individuals for Hyperloop transit.  However, this  is probably the most likely way to raise the $10b initial amount for the LA/SF line.  Also, we would have to charge passengers $0.10/mile so $35 one way on the Hyperloop.
+
+### Estimated Revenues
+
+Passenger: 30pods/hr \* 24hr/day \* 365day/yr \* 45 passengers/pod \* $0.10/passenger/mile \* 350miles = $493m/yr (max)
+
+Other (same as above): $200m/yr
+
+Total Revenues: $693m/yr
+
+\- Operating Expenses: $50m/yr
+
+= Net Profit: $643m/yr
+
+Time to payoff $10b = $10,000m / $643m/yr = 15.5yrs (assuming no interest on the investment)
+
