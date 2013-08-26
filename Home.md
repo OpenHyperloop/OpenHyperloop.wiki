@@ -6,9 +6,9 @@ More information:
 
 * The [Wikipedia](https://en.wikipedia.org/wiki/Hyperloop) page.
 
-* The [Original PDF](https://github.com/OpenHyperloop/OpenHyperloop/tree/master/OriginalDocument)
+* The original alpha document: [PDF](https://github.com/OpenHyperloop/OpenHyperloop/tree/master/OriginalDocument) [online](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Hyperloop-Alpha)
 
-* The [markdown version of the PDF](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Hyperloop-Alpha)
+Elon intended for the full specifications to be open source and available to all.  The goal of this project is to fulfill that vision so all Hyperloop systems can be compatible, similar to how all rail roads are the same width, same type of rails, etc and a rail road car made for one rail system can also run on another rail system.
 
 # What is OpenHyperloop?
 
@@ -44,7 +44,7 @@ This wiki will have distilled thoughts and discussions on the Hyperloop and the 
 
 # Vision
 
-A nationwide subway system connecting major cities at first (and then minor cities).
+A nationwide subway (Hyperloop) system connecting major cities at first (and then minor cities).
 
 Elon originally proposed that this mode of transit would only make sense for less than 1000 miles before supersonic travel made more sense.  I disagree.  I believe the inflection point is closer to 4000 miles since air travel requires arriving at the airport at least 2-3 hours ahead of time (sorry Elon, we don't all have private jets we can just drive up and hop on).
 
@@ -53,6 +53,12 @@ Consider:
 1. NY to LA via Hyperloop would be about 4hrs with no weather delays, no needing to get to the terminal 2-3 hours in advance, no waiting in lines to check luggage, etc.  This is also a sustainable means of transit since it runs entirely on solar.
 
 2. NY to LA via Mach 2 aircraft would take about 2hrs (wheels up to wheels down), but just having to get to the airport 2hrs ahead of time would negate that advantage leaving you still needing to plan on 4hrs for the entire trip, and maybe even more if you have to park your car far away and shuttle to the airport terminal.  Also, this trip would be subject to weather delays and burn tons (literally) of fossil fuels.
+
+# Why Open Source?
+
+It was Elons goal for this project to be Open Source and available to all.
+
+If someone takes all of this information and builds their own Hyperloop, then go for it!  I would love to lead the project myself, but if someone else does it, that would be great.  I want to see a Hyperloop system built nationwide, regardless of if I build it or not.
 
 # Hyperloop Components
 
