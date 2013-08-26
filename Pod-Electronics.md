@@ -7,6 +7,7 @@ This should contain a bit more details about the electronic components of the hy
       - emergency level: can be lower, 50? lumen/psgr -> 1 watt/psgr
       - anybody know the standard illumination levels, i.e., for airliners?
             (It's probably in lux or lumen/sq meter, not just lumen...)
+
 * Fan
      - mass, power, rotary momentum and kinectic energy...
      - motor design...
@@ -114,7 +115,7 @@ This should contain a bit more details about the electronic components of the hy
 
 
 Comment:  I seem to be stepping on this page pretty hard, 
-   and I haven't even done any real number-work yet. 
+   and I haven't even done any real number-work yet.  
   I'm enthusiastic but I don't want to be obnoxious.
   I'm new to github.  What's the protocol to negotiate such things?  
   Should I try forking this wiki?  Tell me when...
