@@ -61,6 +61,7 @@ This should contain a bit more details about the electronic components of the hy
               sensor data packet 1 Kbyte = 10 kBit, every 10 millisec -> 1 MBaud 
              
       - line-of-sight: won't transmit around curves much
+          - horizon distance for tightest allowable curve: ...
       - stations on tube-wall might be very small, so, very minimal disruption of tube wall
 
    - near-field induction to a wall-embedded cable running large length: ...
