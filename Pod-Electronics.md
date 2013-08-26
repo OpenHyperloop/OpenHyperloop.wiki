@@ -32,6 +32,11 @@ This should contain a bit more details about the electronic components of the hy
    - I think it would be cool to give passengers access to a page showing wide variety of sensor data 
         at their display, and options (almost a programming language) to combine them 
         into a subliminal background sound of their choosing.
+   - to assure clear tube: down-tube sonar?  frequency-sweeping waveguide reflectometer?
+        Cameras, easily, but only until curve-horizon...
+       Most of these would not actually provide enough advanced notice to stop in time,
+           but they'd be reassuring, see occasional minor debris or whatever, 
+           and provide clues in case of a crash.
 
 * Battery
      - cooling & gas-control structures, for both normal and burning conditions
