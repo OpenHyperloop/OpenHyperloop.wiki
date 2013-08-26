@@ -6,7 +6,7 @@ More information:
 
 * The [Wikipedia](https://en.wikipedia.org/wiki/Hyperloop) page.
 
-* The original alpha document: [PDF](https://github.com/OpenHyperloop/OpenHyperloop/tree/master/OriginalDocument) [online](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Hyperloop-Alpha)
+* The original alpha document: [PDF](https://github.com/OpenHyperloop/OpenHyperloop/tree/master/OriginalDocument) | [online](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Hyperloop-Alpha)
 
 Elon intended for the full specifications to be open source and available to all.  The goal of this project is to fulfill that vision so all Hyperloop systems can be compatible, similar to how all rail roads are the same width, same type of rails, etc and a rail road car made for one rail system can also run on another rail system.
 
