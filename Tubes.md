@@ -41,3 +41,5 @@ The 3D model for this is available in SketchUp 8 format in the repository [here]
 # Other thoughts
 
 The original design had no 'Y' concept in the tubes allowing turn offs or switching to other tracks.  I propose a 500ft straight section with a tube bending off to an opening that is adjacent to the standard opening.  This would allow rerouting passengers to other lines if a section of tube needs replacement or repair.
+
+Also, I think the tubes should have some type of basic ladder structure going over the tubes and  a scaffolding structure under the tubes to facilitate maintenance and possible evacuation.
