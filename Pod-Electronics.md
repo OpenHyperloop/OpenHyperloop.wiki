@@ -6,6 +6,7 @@ This should contain a bit more details about the electronic components of the hy
            - each passenger's zone dimmable at their seat
       - emergency level: can be lower, 50? lumen/psgr -> 1 watt/psgr
       - anybody know the standard illumination levels, i.e., for airliners?
+            (It's probably in lux or lumen/sq meter, not just lumen...)
 * Fan
      - mass, power, rotary momentum and kinectic energy...
      - motor design...
