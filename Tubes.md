@@ -16,6 +16,12 @@ The tubes can be either:
 
 2. Crane lifted one by one by being bolted on to the end of an existing tube already attached to the pylons
 
+## Sketch
+
+![](https://raw.github.com/OpenHyperloop/OpenHyperloop/master/Tubes/Sketches/StraightTube.png)
+
+The 3D model for this is available in SketchUp 8 format in the repository [here](https://github.com/OpenHyperloop/OpenHyperloop/tree/master/Tubes/Sketches)
+
 ## Advantages
 
 * Single type of tube would allow faster manufacturing
