@@ -53,6 +53,6 @@ Also, I think the tubes should have some type of basic ladder structure going ov
        - the air-bearing legs would need articulation and the feet probably need to adjust to changing curvature, from circular-trough to flat-surface.
     - Also, it sounds so (expletive deleted) risky, running towards the cusp from the lower stem of the Y.
          How can you make absolutely foolproof to go left or right, and never in the middle?   
-    - So I think any line branching requires stopping at a mid-line station, or at least airlocks greatly slowing. 
+    - So I think any line branching requires stopping at a mid-line station, or at least airlocks and greatly slowing. 
 
 
