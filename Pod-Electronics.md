@@ -103,8 +103,8 @@ This should contain a bit more details about the electronic components of the hy
     - media streaming
     - sensors display
     - communication 
-       minimum: IM w. system operator & other passengers; IM-to-{text, e-mail, twitter).
-       more:  general internet service? what download rate? cell-phone link?)
+       - minimum: IM w. system operator & other passengers; IM-to-{text, e-mail, twitter).
+       - more:  general internet service? what download rate? cell-phone link?)
     - I flew Virgin Airlines once a few years ago; this display system would be similar to theirs, 
          I hope just a little better...
     - programmability:  I think it would be cool to give passengers access to a page showing wide variety of sensor data at their display, and options (almost a programming language) to combine them into a subliminal background sound of their choosing.  Also demure alarm-sounds settable at locations or progress intervals...
