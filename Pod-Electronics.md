@@ -106,6 +106,7 @@ This should contain a bit more details about the electronic components of the hy
 Comment: I seem to be stepping on this page pretty hard, 
    and I haven't even done any real number-work yet. 
   I'm enthusiastic but I don't want to be obnoxious.
-  What's the protocol to negotiate such things?  should I try forking this wiki?  Tell me when...
+  I'm new to github.  What's the protocol to negotiate such things?  
+  Should I try forking this wiki?  Tell me when...
 (jimswen)
 
