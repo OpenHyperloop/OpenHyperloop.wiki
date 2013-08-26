@@ -92,3 +92,20 @@ This should contain a bit more details about the electronic components of the hy
         - for DC field: slot cuts thru tube, patched with anything non-magnetic, sturdy, cheap.
         - wall-embedded cable or ribbon(s) running down tube...
 
+* Passenger display system
+    - media streaming
+    - sensors display
+    - communication 
+       minimum: IM w. system operator & other passengers; IM-to-{text, e-mail, twitter).
+       more:  general internet service? what download rate? cell-phone link?)
+
+* Whole-cabin audio intercom w. system operator, under control of system operator & automation.
+
+
+
+Comment: I seem to be stepping on this page pretty hard, 
+   and I haven't even done any real number-work yet. 
+  I'm enthusiastic but I don't want to be obnoxious.
+  What's the protocol to negotiate such things?  should I try forking this wiki?  Tell me when...
+(jimswen)
+
