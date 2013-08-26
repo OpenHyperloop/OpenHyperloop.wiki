@@ -2,10 +2,10 @@ This should contain a bit more details about the electronic components of the hy
 
 * Lighting Internal
       - white LEDs for sure...
-      - normal level: guess 500 lumen/psgr (passenger), at 50 lumens/watt -> 10 watts/psgr
+      - normal level: guess 500? lumen/psgr (passenger), at 50 lumens/watt -> 10 watts/psgr
            - each passenger's zone dimmable at their seat
-      - emergency level: can be lower, 50 lumen/psgr -> 1 watt/psgr
-  
+      - emergency level: can be lower, 50? lumen/psgr -> 1 watt/psgr
+      - anybody know the standard illumination levels, i.e., for airliners?
 * Fan
      - mass, power, rotary momentum and kinectic energy...
      - motor design...
@@ -17,13 +17,20 @@ This should contain a bit more details about the electronic components of the hy
    - wallspeed is the real speed, airspeed consists of 2 pressure sensors, one fore and one aft,
          to measure air pile-up, i.e., the effectiveness of compressor functioning, 
          or during emergency stopping the present degree of air-braking effect
+   
 * Sensors
-   - pressure front, pressure rear, wallspeed, acceleration 3-axis, turning rates 3-axis,
+   - pressure front, pressure rear, wallspeed, acceleration 3-axis, turning rates 3-axis, 
+        flux/thrust level at linear motor susceptors, ...
    - temperatures: many: air in front, air in rear (exhaust), compressor 1 outlet, compressor 2 outlet,
         batteries, passengers, side-skin n? places
-   - relevant to human passengers: accel 3-axis, gyro 3-axis, air pressure, temperature, O2 content,
-        Carbon Monoxide, smoke, acid vapors, humidity, organic odor level, 
+   - relevant to human passengers: accel 3-axis, gyro 3-axis, internal air pressure, temperature, 
+        O2 percent, Carbon Monoxide, smoke, acid vapors, humidity, organic odor level, 
         light level and light flicker level, sound level, motion level sensor for bodies inside capsule, 
+   - for evacuation should probably have external air pressure & temperature sensors, 
+        with displays visible to all passengers
+   - I think it would be cool to give passengers access to a page showing wide variety of sensor data 
+        at their display, and options (almost a programming language) to combine them 
+        into a subliminal background sound of their choosing.
 
 * Battery
      - cooling & gas-control structures, for both normal and burning conditions
@@ -35,7 +42,28 @@ This should contain a bit more details about the electronic components of the hy
 
 * A way to communicate with stations along the pods 
        to relay information about the pod location, status etc. 
-    - Wireless?
+
+   - Radio: 
+      - patch antennas for 2.5 or 5 GHz would require only 1/8-inch round hole drilled thru tube wall
+         - perhaps these should be recessed into wall, requiring a 2-inch countersink tool 
+      - better to have an antenna which projects longitudinally along axis of tube.
+          It will be a multi-mode waveguide, link-strength not very stable...
+      - perhaps radio should be at the frequency of a fundamental-mode of the tube as a waveguide
+      - range estimates...
+      - distance detection from signal... transponders, signal-strength at straddling antenna-stations...
+      - tube-radar to measure capsule position between antenna-stations ?
+
+   - Optical:
+      - probably IR laser 1? W with 50? MHz subcarrier modulation
+      - data-rate lower for good range... 
+           what's adequate data-rate?  
+              sensor data packet 1 Kbyte = 10 kBit, every 10 millisec -> 1 MBaud 
+             
+      - line-of-sight: won't transmit around curves much
+      - stations on tube-wall might be very small, so, very minimal disruption of tube wall
+
+   - near-field induction to a wall-embedded cable running large length: ...
+       - dilemma: cut long groove, or cope with minimized protrusion ...
 
 * Way to charge the battery. induction?
     - direct contacts
@@ -60,4 +88,5 @@ This should contain a bit more details about the electronic components of the hy
     - how to get transmission thru thick steel tube-wall?
         - tubes with section cut out and patched with other materials (insulator & coil...)
         - for DC field: slot cuts thru tube, patched with anything non-magnetic, sturdy, cheap.
+        - wall-embedded cable or ribbon(s) running down tube...
 
