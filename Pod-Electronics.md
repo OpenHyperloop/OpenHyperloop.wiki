@@ -65,7 +65,8 @@ This should contain a bit more details about the electronic components of the hy
    - near-field induction to a wall-embedded cable running large length: ...
        - dilemma: cut long groove, or cope with minimized protrusion ...
 
-* Way to charge the battery. induction?
+* Way to charge the battery. (induction?)
+
     - direct contacts
         - only when out-of-service, out-of-tube, docked in station
             - manually connected vs. automated ?
