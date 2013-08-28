@@ -77,3 +77,21 @@ These pages detail my thoughts and analysis on the individual components and the
 * [Stations](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Stations)
 
 * [Business Models](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Business-Models)
+
+@jimswen has also created some create pages on:
+
+* [Safety Outlines](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Safety-Outlines)
+
+* [Pod Electronics](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Pod-Electronics)
+
+* [Reference Values](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Reference-values)
+
+# Community
+
+Also look at some other sites talking about the Hyperloop:
+
+<http://www.letsbuildahyperloop.com/> Wants to start with a 1:10 scale model of a section of Hyperloop for proof-of-concept.  Has a mailing list area to sign up to talk Hyperloop.
+
+<http://hyperloopcommunity.com/> Has some forums for more informal discussion of the Hyperloop
+
+<http://www.reddit.com/r/hyperloop/> The subreddit for Hyperloop discussion
