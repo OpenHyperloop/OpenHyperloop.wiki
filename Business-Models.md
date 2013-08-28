@@ -116,6 +116,10 @@ If the crowdfunding effort falls short, then we hopefully get as far as the init
 
 [Here](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Crowdfunding) are my current thoughts and plans for crowdfunding the Hyperloop.
 
+## Option C.2
+
+Raise the money via IPO.  To do this, we would need to create an entity with about 1b shares and IPO about 400m of them and hope for $20/share.  This would raise $8b which should hopefully be enough, and create a company with a market cap of $20b on revenues that might reach $700m if things go well, yielding about a 28x discrepancy between the market cap and the revenues, which actually wouldn't be too bad, just that it's not a sustainable way to raise the money for the hyperloop.  The next step would be to hope the proof of concept would encourage public investment. 
+
 ## Option D
 
 Shop the idea around to other countries and see if they will be interested in bringing Hyperloop to their country.
