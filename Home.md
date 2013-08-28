@@ -78,7 +78,7 @@ These pages detail my thoughts and analysis on the individual components and the
 
 * [Business Models](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Business-Models)
 
-@jimswen has also created some create pages on:
+@jimswen has also created some great pages on:
 
 * [Safety Outlines](https://github.com/OpenHyperloop/OpenHyperloop/wiki/Safety-Outlines)
 
