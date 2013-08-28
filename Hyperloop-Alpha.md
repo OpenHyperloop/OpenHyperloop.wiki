@@ -1,8 +1,8 @@
-Note: This was translated from PDF by [pooyak](https://github.com/pooyak/hyperloop)
+Note: This was translated from PDF by [@pooyak](https://github.com/pooyak/hyperloop)
 
 # Hyperloop Alpha
 
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-1_1.jpg)
+![](images/hyperloop_alpha-1_1.jpg)
 
 **Intro**
 
@@ -26,9 +26,6 @@ as  I  know  many  others  were  too.  How  could  it  be  that  the  home  of  
 Valley and JPL – doing incredible things like indexing all the world’s knowledge
 and putting rovers on Mars – would build a bullet train that is both one of the
 most  expensive  per  mile  and  one  of  the  slowest  in  the  world?  Note,  I  am
-
-* * * * *
-
 hedging  my  statement  slightly  by  saying  “one  of”.  The  head  of  the  California
 high speed rail project called me to complain that it wasn’t the very slowest
 bullet train nor the very most expensive per mile.
@@ -76,8 +73,6 @@ right geometry, the sonic boom noise on the ground would be no louder than
 current  airliners,  so  that  isn’t  a  showstopper.  Also,  a  quiet  supersonic  plane
 immediately  solves  *every*  long  distance  city  pair  without  the  need  for  a  vast
 new worldwide infrastructure.
-
-* * * * *
 
 However, for a sub several hundred mile journey, having a supersonic plane is
 rather pointless, as you would spend almost all your time slowly ascending and
@@ -127,9 +122,6 @@ in the system. Not good.
 
 Nature’s  top  speed  law  for  a  given  tube  to  pod  area  ratio  is  known  as  the
 Kantrowitz limit. This is highly problematic, as it forces you to either go slowly
-
-* * * * *
-
 or  have  a  super  huge  diameter  tube.  Interestingly,  there  are  usually  two
 solutions to the Kantrowitz limit – one where you go slowly and one where you
 go really, really fast.
@@ -180,8 +172,6 @@ dollars for the tube. Even several billion is a low number when compared with
 several tens of billion proposed for the track of
 the California rail project.
 
-* * * * *
-
 The key advantages of a tube vs. a railway track are that it can be built above
 the  ground  on  pylons  and  it  can  be  built  in  prefabricated  sections  that  are
 dropped  in  place  and  joined  with  an  orbital  seam  welder.  By  building  it  on
@@ -230,16 +220,11 @@ by LightSail.
 
 ****
 
-
-* * * * *
-
 **Hyperloop Preliminary Design Study**
 
 **Technical Section**
 
-****
-
-**1. Abstract**
+### 1. Abstract
 
 Existing conventional modes of transportation of people consists of four unique
 types:  rail,  road,  water,  and  air.  These  modes  of  transport  tend  to  be  either
@@ -273,112 +258,54 @@ one-way ticket on the passenger Hyperloop.
 Useful  feedback  is  welcomed  on  aspects  of  the  Hyperloop  design.  E-mail
 feedback to[ hyperloop@spacex.com ](mailto:hyperloop@spacex.com)o[r hyperloop@teslamotors.com.](mailto:hyperloop@teslamotors.com)
 
-**2. Table of Contents**
+### 2. Table of Contents
 
-[1. Abstract.................................................................................. 6]()
-
-[2. Table of Contents ...................................................................... 6]()
-
-[3. Background .............................................................................. 8]()
-
-[4. Hyperloop Transportation System.................................................... 9]()
-
-
-
-[&nbsp;&nbsp;4.1. Capsule............................................................................ 11]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.1.1. Geometry .................................................................... 13]()
-
-* * * * *
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.1.2. Interior....................................................................... 15]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.1.3. Compressor.................................................................. 17]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.1.4. Suspension................................................................... 20]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.1.5. Onboard Power ............................................................. 22]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.1.6. Propulsion ................................................................... 22]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.1.7. Cost........................................................................... 23]()
-
- 
-
-[&nbsp;&nbsp;4.2. Tube ............................................................................... 24]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.2.1. Geometry .................................................................... 25]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.2.2. Tube Construction.......................................................... 26]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.2.3. Pylons and Tunnels......................................................... 27]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.2.4. Station Construction ....................................................... 31]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.2.5. Cost........................................................................... 32]()
-
- 
-
-[&nbsp;&nbsp;4.3. Propulsion ........................................................................ 32]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.3.1. Capsule Components (Rotor) ............................................. 35]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.3.2. Tube Components (Stator) ................................................ 36]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.3.3. Energy Storage Components .............................................. 37]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.3.4. Cost........................................................................... 37]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.3.5. Propulsion for Passenger Plus Vehicle System ......................... 38]()
-
- 
-
-[&nbsp;&nbsp;4.4. Route .............................................................................. 38]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.4.1. Route Optimization ........................................................ 40]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.4.1.1. Los Angeles/Grapevine - South ........................................ 43]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.4.1.2. Los Angeles/Grapevine – North ........................................ 45]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.4.1.2. I-5 .......................................................................... 47]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.4.1.3. I-580/San Francisco Bay................................................. 48]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.4.3. Station Locations ........................................................... 50]()
-
- 
-
-[&nbsp;&nbsp;4.5. Safety and Reliability ........................................................... 52]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.5.1. Onboard Passenger Emergency........................................... 52]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.5.2. Power Outage ............................................................... 53]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.5.2. Capsule Depressurization ................................................. 53]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.5.3. Capsule Stranded in Tube ................................................. 54]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.5.4. Structural Integrity of the Tube in Jeopardy........................... 54]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.5.5. Earthquakes ................................................................. 54]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.5.6. Human Related Incidents ................................................. 54]()
-
-[&nbsp;&nbsp;&nbsp;&nbsp;4.5.7. Reliability.................................................................... 55]()
-
- 
-
-[&nbsp;&nbsp;4.6. Cost................................................................................ 55]()
-
-* * * * *
-
-[6. Conclusions ............................................................................ 56]()
-
-[7. Future Work ........................................................................... 57]()
+* 1. [Abstract](#1-abstract)
+* 2. [Table of Contents](#2-table-of-contents)
+* 3. [Background](#3-background)
+* 4. [Hyperloop Transportation System](#4-hyperloop-transportation-system)
+* 4.1. [Capsule](#41-capsule)
+* 4.1.1. [Geometry](#411-geometry)
+* 4.1.2. [Interior](#412-interior)
+* 4.1.3. [Compressor](#413-compressor)
+* 4.1.4. [Suspension](#414-suspension)
+* 4.1.5. [Onboard Power](#415-onboard-power)
+* 4.1.6. [Propulsion](#416-propulsion)
+* 4.1.7. [Cost](#417-cost)
+* 4.2. [Tube](#42-tube)
+* 4.2.1. [Geometry](#421-geometry)
+* 4.2.2. [Tube Construction](#422-tube-construction)
+* 4.2.3. [Pylons and Tunnels](#423-pylons-and-tunnels)
+* 4.2.4. [Station Construction](#424-station-construction)
+* 4.2.5. [Cost](#425-cost)
+* 4.3. [Propulsion](#43-propulsion)
+* 4.3.1. [Capsule Components (Rotor)](#431-capsule-components-rotor)
+* 4.3.2. [Tube Components (Stator)](#432-tube-components-stator)
+* 4.3.3. [Energy Storage Components](#433-energy-storage-components)
+* 4.3.4. [Cost](#434-cost)
+* 4.3.5. [Propulsion for Passenger Plus Vehicle System](#435-propulsion-for-passenger-plus-vehicle-system)
+* 4.4. [Route](#44-route)
+* 4.4.1. [Route Optimization](#441-route-optimization)
+* 4.4.1.1. [Los Angeles/Grapevine - South](#4411-los-angelesgrapevine--south)
+* 4.4.1.2. [Los Angeles/Grapevine – North](#4412-los-angelesgrapevine--north)
+* 4.4.1.3. [I-5](#4413-i-5)
+* 4.4.1.4. [I-580/San Francisco Bay](#4414-i-580san-francisco-bay)
+* 4.4.3. [Station Locations](#443-station-locations)
+* 4.5. [Safety and Reliability](#45-safety-and-reliability)
+* 4.5.1. [Onboard Passenger Emergency](#451-onboard-passenger-emergency)
+* 4.5.2. [Power Outage](#452-power-outage)
+* 4.5.3. [Capsule Depressurization](#453-capsule-depressurization)
+* 4.5.4. [Capsule Stranded in Tube](#454-capsule-stranded-in-tube)
+* 4.5.5. [Structural Integrity of the Tube in Jeopardy](#455-structural-integrity-of-the-tube-in-jeopardy)
+* 4.5.6. [Earthquakes](#456-earthquakes)
+* 4.5.7. [Human Related Incidents](#457-human-related-incidents)
+* 4.5.8. [Reliability](#458-reliability)
+* 4.6. [Cost](#46-cost)
+* 6. [Conclusions](#6-conclusions)
+* 7. [Future Work](#7-future-work)
 
 
-**3. Background**
+### 3. Background
 
 The  corridor  between  San  Francisco,  California  and  Los  Angeles,  California  is
 one  of  the  most  often  traveled  corridors  in  the  American  West.  The  current
@@ -422,9 +349,7 @@ Francisco.  Options  are  also  included  to  increase  the  transportation  sys
 other  major  population  centers  across  California.  It  is  also  worth  noting  the
 energy cost of this system is less than any currently existing mode of transport
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-9_1.png)
+![](images/hyperloop_alpha-9_1.png)
 
 [(Figure  1).](hyperloop_alpha.html#9)  The  only  system  that  comes  close  to  matching  the  low  energy
 requirements of Hyperloop is the fully electric Tesla Model S.
@@ -435,7 +360,7 @@ journey between Los Angeles and San Francisco for**
 
 **various modes of transport.**
 
-**4. Hyperloop Transportation System**
+### 4. Hyperloop Transportation System
 
 Hyperloop [(Figure 2 ](hyperloop_alpha.html#10)throu[gh Figure 3) ](hyperloop_alpha.html#11)is a proposed transportation system for
 traveling  between  Los  Angeles,  California, and  San  Francisco,  California  in  35
@@ -450,23 +375,6 @@ usage hours).
 
 b.  A larger system has also been sized that allows transport of 3 full
  size automobiles with passengers to travel in the capsule.
-
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_1.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_2.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_3.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_4.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_5.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_6.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_7.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_8.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_9.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_10.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_11.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_12.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_13.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_14.png)
 
 c.  The  capsules  are  separated  within the  tube  by  approximately  23
  miles (37 km) on average during operation.
@@ -494,25 +402,12 @@ a.  There will be a station at Los Angeles and San Francisco. Several
 
 b.  The  majority  of  the  route  will  follow  I-5  and  the  tube  will  be
  constructed in the median.
-  Los
 
-
- San
-
- Angeles,
-
-
- Francisco,
-  CA
- CA
-
+![](images/hyperloop_alpha-10_1.png)
 
 **Figure 2. Hyperloop conceptual diagram.**
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-11_1.jpg)
-
+![](images/hyperloop_alpha-11_1.jpg)
 
 **Figure 3. Hyperloop tube stretching from Los Angeles to San Francisco.**
 
@@ -527,7 +422,7 @@ those  travelers  to  use  the  Hyperloop  during  rush  hour.  The  lower  cost
 traveling  on  Hyperloop  is  likely  to  result  in  increased  demand,  in  which  case
 the time between capsule departures could be significantly shortened.
 
-**4.1. Capsule**
+### 4.1. Capsule
 
 Two versions of the Hyperloop capsules are being considered: a passenger only
 version and a passenger plus vehicle version.
@@ -541,26 +436,6 @@ activity  during  rush  hour,  6  of  which  are  at  the  terminals  for  loadi
 unloading of the passengers in approximately 5 minutes.
 
  *Hyperloop Passenger Plus Vehicle Capsule *
-
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_1.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_2.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_3.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_4.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_5.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_6.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_7.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_8.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_9.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_10.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_11.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_12.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_13.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_14.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_15.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_16.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_17.png)
 
 The passenger plus vehicle version of the Hyperloop will depart as often as the
 passenger  only  version,  but  will  accommodate  3  vehicles  in  addition  to  the
@@ -592,44 +467,22 @@ and  also  reduces  power  requirements  for  the  capsule.  The  capsules  trav
 The proposed capsule geometry houses several distinct systems to reside within
 the outer mold line[ (Figure 4).](hyperloop_alpha.html#12)
 
-
-
- Inlet
- Compressor
-
- Compressor
- Batteries
- fan
- motor
- Firewall/
- Seating  Suspension
- Air storage
-
-
- sound bulkhead  (2 x 14)
-
+![](images/hyperloop_alpha-12_1.png)
 
 **Figure 4. Hyperloop passenger capsule subsystem
 notional locations (not to scale).**
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-13_1.jpg)
-
-**4.1.1. Geometry**
+### 4.1.1. Geometry
 
 In order to optimize the capsule speed and performance, the frontal area has
 been  minimized  for  size  while  maintaining  passenger  comfort  [(Figure  5  ](hyperloop_alpha.html#13)and
 [Figure 6).](hyperloop_alpha.html#14)
 
+![](images/hyperloop_alpha-13_1.jpg)
 
 **Figure 5. Hyperloop passenger transport capsule conceptual design sketch.**
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-14_1.jpg)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-14_2.png)
-
+![](images/hyperloop_alpha-14_1.jpg)
 
 **Figure 6. Hyperloop passenger transport capsule conceptual design rendering.**
 
@@ -639,10 +492,9 @@ propulsion.  Aerodynamic  simulations  have  demonstrated  the  validity  of  th
 ‘compressor
 within a tube’ concept [(Figure 7).](hyperloop_alpha.html#14)
 
+![](images/hyperloop_alpha-14_2.png)
 
 **Figure 7. Streamlines for capsule traveling at high subsonic velocities inside Hyperloop.**
-
-* * * * *
 
 *Hyperloop Passenger Capsule *
 
@@ -680,7 +532,7 @@ including the luggage compartments and door mechanism. The overall cost of
 the structure including
 manufacturing is targeted to be no more than \$275,000.
 
-**4.1.2. Interior**
+### 4.1.2. Interior
 
 The  interior  of  the  capsule  is  specifically  designed  with  passenger  safety  and
 comfort  in  mind.  The  seats  conform  well  to  the  body  to  maintain  comfort
@@ -691,25 +543,18 @@ their own personal entertainment system.
 
 The Hyperloop passenger capsule [(Figure 8 ](hyperloop_alpha.html#16)and[ Figure 9) ](hyperloop_alpha.html#16)overall interior weight
 is  expected  to  be  near  5,500  lb  (2,500  kg)  including  the  seats,  restraint
-systems,  interior  and  door  panels,  luggage  compartments,  and  entertainment
-
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-16_1.jpg)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-16_2.jpg)
-
-displays. The overall cost of the interior components is targeted to be no more
+systems,  interior  and  door  panels,  luggage  compartments,  and  entertainment displays. The overall cost of the interior components is targeted to be no more
 than \$255,000.
 
+![](images/hyperloop_alpha-16_1.jpg)
 
 **Figure 8. Hyperloop passenger capsule version with doors open at
 the station.**
 
+![](images/hyperloop_alpha-16_2.jpg)
 
 **Figure 9. Hyperloop passenger capsule version cutaway with passengers onboard.**
  *Hyperloop Passenger Plus Vehicle Capsule *
-
-* * * * *
 
 The  Hyperloop  passenger  plus  vehicle  capsule  overall  interior  weight  is
 expected to be near 6,000 lb (2,700 kg) including the seats, restraint systems,
@@ -717,7 +562,7 @@ interior  and  door  panels,  luggage  compartments,  and  entertainment  displa
 The  overall  cost  of  the  interior  components  is  targeted  to  be  no  more  than
 \$185,000.
 
-**4.1.3. Compressor**
+### 4.1.3. Compressor
 
 One important feature of the capsule is the onboard compressor, which serves
 two purposes. This system allows the capsule to traverse the relatively narrow
@@ -765,92 +610,10 @@ b.  An estimated 3,400 lb (1,500 kg) of batteries provides 45 minutes
 of  onboard  compressor  power,  which  is  more  than  sufficient  for
 the travel time with added reserve backup power.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_1.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_2.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_3.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_4.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_5.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_6.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_7.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_8.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_9.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_10.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_11.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_12.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_13.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_14.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_15.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_16.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_17.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_18.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_19.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_20.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_21.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_22.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_23.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_24.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_25.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_26.png)
-
 c.  Onboard  batteries  are  changed  at  each  stop  and  charged  at  the
  stations.
- *Axial compressor*
- Air Out
- *Nozzle expander*
- *P * ≈ 276 kW
- *p* ≈ 2.1 kPa
- in
 
-
- *T* ≈ 857 K
-
-
- 𝑚  ≈ 0.29 kg/s
- Air In
-
- *p* ≈ 99 Pa
-
- *T* ≈ 292 K
- 𝑚  ≈ 0.2 kg/s
- Air Out
- Air Cooled
- 𝑚  ≈ 0.49 kg/s
-
- *F*thrust ≈ 170 N
- *T*  300 K
- *P*
-
- *P*
- thrust ≈ 58 kW
- in ≈ 52 kW
-
- *Intercooler*
- *Intercooler*
-
- Air
- Water Reservoir
-
-
-
-
-
- *p* ≈ 11 kPa
- *p* ≈ 101 kPa
- *T* ≈ 400 K
- *T* ≈ 293 K
-𝑚 ≈ 290 kg
- Air Out
-
- *p* ≈ 11 kPa
-
- *T* ≈ 557 K
-  Steam
- Steam Out
- Water  In
-𝑚 𝐻2𝑂 ℓ  ≈ 0.14 kg/s
-
+![](images/hyperloop_alpha-18_1.png)
 
 **Figure 10. Compressor schematic for passenger capsule.**
  *Hyperloop Passenger Plus Vehicle Capsule *
@@ -874,34 +637,6 @@ a.  This air is stored in onboard composite overwrap pressure vessels.
 b.  The  stored  air  is  eventually  consumed  by  the  air  bearings  to
  maintain distance between the capsule and tube walls.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_1.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_2.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_3.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_4.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_5.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_6.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_7.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_8.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_9.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_10.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_11.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_12.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_13.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_14.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_15.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_16.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_17.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_18.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_19.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_20.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_21.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_22.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_23.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_24.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_25.png)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_26.png)
  4.  An onboard water tank is used for cooling of the air.
 
 a.  Water is pumped at 0.86 lb/s (0.39 kg/s) through two intercoolers
@@ -922,70 +657,13 @@ the travel time with added reserve backup power.
 
 c.  Onboard  batteries  are  changed  at  each  stop  and  charged  at  the
  stations.
- *Axial compressor*
- Air Out
- *Nozzle expander*
- *P * ≈ 808 kW
- *p* ≈ 2.1 kPa
- in
 
-
- *T* ≈ 857 K
-
-
- 𝑚  ≈ 1.23 kg/s
- Air In
-
- *p* ≈ 99 Pa
-
- *T* ≈ 292 K
- 𝑚  ≈ 0.2 kg/s
- Air Out
- Air Cooled
- 𝑚  ≈ 1.43 kg/s
-
- *F*thrust ≈ 72 N
- *T*  300 K
- *P*
-
- *P*
- thrust ≈ 247 kW
- in ≈ 60 kW
-
- *Intercooler*
- *Intercooler*
-
- Air
- Water Reservoir
-
-
-
-
-
- *p* ≈ 13.4 kPa
- *p* ≈ 101 kPa
- *T* ≈ 400 K
- *T* ≈ 293 K
-𝑚 ≈ 818 kg
- Air Out
-
- *p* ≈ 13.4 kPa
-
- *T* ≈ 59 K
-  Steam
- Steam Out
- Water  In
-𝑚 𝐻2𝑂 ℓ  ≈ 0.39 kg/s
-
+![](images/hyperloop_alpha-19_1.png)
 
 **Figure 11. Compressor schematic
 for passenger plus vehicle capsule.**
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-20_1.jpg)
-
-**4.1.4. Suspension**
+### 4.1.4. Suspension
 
 Suspending  the  capsule  within  the  tube  presents  a  substantial  technical
 challenge  due  to  transonic  cruising  velocities.  Conventional  wheel  and  axle
@@ -996,6 +674,7 @@ these  conventional  options  is  an  air  bearing  suspension.  Air  bearings  
 stability  and  extremely  low  drag  at  a  feasible  cost  by  exploiting  the  ambient
 atmosphere in the tube.
 
+![](images/hyperloop_alpha-20_1.jpg)
 
 **Figure 12: Schematic of
 air bearing skis that support the capsule.**
@@ -1026,9 +705,6 @@ thin air film: external pressurization and aerodynamics.
 The  aerodynamic  method  of  generating  pressure  under  the  air  bearings
 becomes  appreciable  at  moderate  to  high  capsule  speeds.  As  the  capsule
 accelerates up to cruising speed, the front tip of each ski is elevated relative
-
-* * * * *
-
 to the back tip such that the ski rests at a slight angle of 0.05º. Viscous forces
 trap a thin film of air in the converging gap between the ski and the tube wall.
 The  air  beneath  the  ski  becomes  pressurized  which  alters  the  flow  field  to
@@ -1074,9 +750,6 @@ The  passenger  plus  vehicle  version  of  the  Hyperloop  capsule  places  mor
 aggressive lifting requirements on the air bearings, but the expanded diameter
 of the tube provides a greater surface area for lift generation. For this version,
 an extra 12 in. (30 cm) of width would be added to each bearing. The nominal
-
-* * * * *
-
 air  supply  pressure  would  increase  to  1.6  psi  (11.2  kPa),  but  the  flow  rate
 required would remain 0.44 lb/s (0.2 kg/s) thanks to the increased area under
 the skis. Drag on the skis at 42 lbf (187 N), results in a power loss of 85 hp (63
@@ -1087,7 +760,7 @@ about  8,400  lb  (3,800  kg)  including  the  compressors,  air  tank,  plumbin
 suspension,  and  bearing  surfaces.  The  overall  cost  of  the  air  bearing
 components is targeted to be no more than \$565,000.
 
-**4.1.5. Onboard Power**
+### 4.1.5. Onboard Power
 
 The passenger capsule power system includes an estimated 5,500 lb (2,500 kg)
 of batteries to power the onboard compressor and capsule systems in addition
@@ -1102,7 +775,7 @@ and electronic components cost is estimated to be near \$200,000 per
 capsule in
 addition to the cost of the suspension system.
 
-**4.1.6. Propulsion**
+### 4.1.6. Propulsion
 
 In order to propel the vehicle at the required travel speed, an advanced linear
 motor  system  is  being  developed  to  accelerate  the  capsule  above  760  mph
@@ -1123,13 +796,10 @@ and luggage weight.
 The overall propulsion system weight attached to the capsule is expected to be
 near 3,500 lb (1,600 kg) including the support and emergency braking system.
 The overall cost of the system is targeted to be no more than \$150,000. This
-
-* * * * *
-
 brings the total capsule weight near 57,000 lb (26,000) kg including passenger,
 luggage, and vehicle weight.
 
-**4.1.7. Cost**
+### 4.1.7. Cost
 
 The  overall  cost  of  the  Hyperloop  passenger  capsule  version  [(Table  1)  ](hyperloop_alpha.html#23)is
 expected to be under \$1.35 million USD including manufacturing and assembly
@@ -1145,111 +815,40 @@ increased to 10 ft 10 in. (3.3 m).
 
 **Table 1. Crew capsule weight and cost breakdown**
 
-**Vehicle Component**
+    Vehicle Component              Cost ($)     Weight (kg)
+    Capsule Structure & Doors:   $   245,000      3100
+    Interior & Seats:            $   255,000      2500
+    Propulsion System:           $    75,000       700
+    Suspension & Air Bearings:   $   200,000      1000
+    Batteries, Motor & Coolant:  $   150,000      2500
+    Air Compressor:              $   275,000      1800
+    Emergency Braking:           $    50,000       600
+    General Assembly:            $   100,000       N/A
+    Passengers & Luggage:                N/A      2800
 
-**Cost (\$)**
+    Total/Capsule:               $ 1,350,000     15000
 
-**Weight (kg)**
-
-** **
-
-
- Capsule Structure & Doors:
-  \$        245,000
- 3100
- Interior & Seats:
-  \$        255,000
- 2500
- Propulsion System:
-  \$          75,000
- 700
- Suspension & Air Bearings:
-  \$        200,000
- 1000
- Batteries, Motor & Coolant:
-  \$        150,000
- 2500
- Air Compressor:
-  \$        275,000
- 1800
- Emergency Braking:
-  \$          50,000
- 600
- General Assembly:
-  \$        100,000
- N/A
- Passengers & Luggage:
-  N/A
- 2800
-
-** **
-
-
- Total/Capsule:
-  \$     1,350,000
- 15000
- Total for Hyperloop:
-
-** \$  54,000,000 **
-
+    Total for Hyperloop:         $54,000,000
 
 **Table 2. Cargo and crew capsule weight and cost breakdown**
 
-**Vehicle Component**
+    Vehicle Component              Cost ($)    Weight (kg)
+    Capsule Structure & Doors:   $   275,000      3500
+    Interior & Seats:            $   185,000      2700
+    Propulsion System:           $    80,000       800
+    Suspension & Air Bearings:   $   265,000      1300
+    Batteries, Motor & Coolant:  $   200,000      5500
+    Air Compressor:              $   300,000      2500
+    Emergency Braking:           $    70,000       800
+    General Assembly:            $   150,000       N/A
+    Passengers & Luggage:                N/A      1400
+    Car & Cargo:                         N/A      7500
+   
+    Total/Capsule:               $ 1,525,000     26000
 
-**Cost (\$)**
+    Total for Hyperloop:         $61,000,000
 
-**Weight (kg)**
-
-
-
- Capsule Structure & Doors:
-  \$        275,000
- 3500
- Interior & Seats:
-  \$        185,000
- 2700
- Propulsion System:
-  \$          80,000
- 800
- Suspension & Air Bearings:
-  \$        265,000
- 1300
- Batteries, Motor & Coolant:
-  \$        200,000
- 5500
- Air Compressor:
-  \$        300,000
- 2500
- Emergency Braking:
-  \$          70,000
- 800
- General Assembly:
-  \$        150,000
- N/A
- Passengers & Luggage:
-  N/A
- 1400
- Car & Cargo:
-  N/A
- 7500
-
-** **
-
-
-
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-24_1.png)
- Total/Capsule:
-  \$     1,525,000
- 26000
- Total for Hyperloop:
-
-** \$  61,000,000 **
-
-
-**4.2. Tube**
+### 4.2. Tube
 
 The  main  Hyperloop  route  consists  of  a  partially  evacuated  cylindrical  tube
 that  connects  the  Los  Angeles  and  San  Francisco  stations  in  a  closed  loop
@@ -1264,6 +863,7 @@ pumps  decreases  exponentially  as  the  pressure  is  reduced  [(Figure  13),]
 further  benefits  from  reducing  tube  pressure  would  be  offset  by  increased
 pumping complexity.
 
+![](images/hyperloop_alpha-24_1.png)
 
 **Figure 13. Typical vacuum pump
 speed for functional pressure range.**
@@ -1285,11 +885,7 @@ accelerate  (or  decelerate)  the  capsule.  More  details  are  available  for 
 propulsion  system  in  section  4.3.  Between  linear  motor  stations,  the  capsule
 will glide with little drag via air bearings.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-25_1.jpg)
-
-**4.2.1. Geometry**
+### 4.2.1. Geometry
 
 The  geometry  of  the  tube  depends  on  the  choice  of  either  the  passenger
 version of Hyperloop or the passenger plus vehicles version of
@@ -1307,6 +903,7 @@ ensures sufficient mass air flow around and through the capsule at all operating
 speeds. Any air that cannot pass around the annulus between the capsule and
 tube is bypassed using the onboard compressor in each capsule.
 
+![](images/hyperloop_alpha-25_1.jpg)
 
 **Figure 14. Hyperloop capsule in tube cutaway with attached solar arrays.**
  *Passenger Hyperloop Tube *
@@ -1319,9 +916,6 @@ is 42.2 ft2 (3.91 m2) giving a capsule/tube area ratio of 36% or a diameter rati
 of  60%.  It  is  critical  to  the  aerodynamics  of  the  capsule  to  keep  this  ratio  as
 large  as  possible, even  though the  pressure  in the tube is  extremely  low.    As
 the capsule moves through the tube, it must displace its own volume of air, in
-
-* * * * *
-
 a  loosely  similar  way  to  a  boat  in  water.  The  displacement  of  the  air  is
 constricted  by  the  walls  of  the  tube,  which  makes  it  accelerate  to  squeeze
 through  the  gaps.  Any  flow  not  displaced  must  be  ingested  by  the  onboard
@@ -1361,14 +955,12 @@ locations  along  the  length  of  the  tube  to  maintain  the  required  press
 despite any possible leaks through the joint and stations. The expected cost of
 all required vacuum pumps is expected to be no more than \$10 million USD.
 
-**4.2.2. Tube Construction
-**In order to keep cost to a minimum, a uniform thickness steel tube reinforced
+### 4.2.2. Tube Construction
+
+In order to keep cost to a minimum, a uniform thickness steel tube reinforced
 with  stringers  was  selected  as  the  material  of  choice  for  the  inner  diameter
 tube  Tube  sections  would  be  pre-fabricated  and  installed  between  pillar
 supports  spaced  100  ft  (30  m)  on  average,  varying  slightly  depending  on
-
-* * * * *
-
 location.  This  relatively  short  span  allows  keeping  tube  material  cost  and
 deflection to a minimum.
 
@@ -1377,6 +969,7 @@ sections  together.  A  specifically  designed  cleaning  and  boring  machine  
 make it possible to surface finish the inside of the tube and welded joints for a
 better  gliding  surface.  In  addition,  safety  emergency  exits  and  pressurization
 ports will be added in key locations along the length of the tube.
+
  *Passenger Hyperloop Tube *
 
 A  tube  wall  thickness  between  0.8  and  0.9  in.  (20  to  23  mm)  is  necessary  to
@@ -1388,6 +981,7 @@ The expected cost for the tube is expected to be less than \$650 million USD,
 including  pre-fabricated  tube  sections  with  stringer  reinforcements  and
 emergency  exits.  The  support  pillars  and  joints  which  will  be  detailed  in
 section 4.2.3.
+
  *Passenger Plus Vehicle Hyperloop Tube *
 
 The  tube  wall  thickness  for  the  larger  tube  would  be  between  0.9  and  1.0  in
@@ -1398,7 +992,7 @@ to  be  less  than  \$1.2  billion  USD.  Since  the  spacing  between  pillars 
 change  and  the  pillars  are  more  expensive  than  the  tube,  the  overall  cost
 increase is kept to a minimum.
 
-**4.2.3. Pylons and Tunnels**
+### 4.2.3. Pylons and Tunnels
 
 The tube will be supported by pillars which constrain the tube in the vertical
 direction but allow longitudinal slip for thermal expansion as well as dampened
@@ -1415,11 +1009,6 @@ be smooth and welded along the high speed gliding middle section.
 the Hyperloop pillars retaining the tube is critical to achieve the
 design  objective  of  the  tube  structure.  The  average  spacing  is  100  ft  (30  m),
 which means there will be near 25,000 pillars supporting both tubes and solar
-
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-28_1.jpg)
-
 panels.  The pillars will be 20 ft (6 m) tall  whenever possible but may vary in
 height in hilly areas or where obstacles are in the way. Also, in some key areas,
 the  spacing  will  have  to  vary  in  order  to  pass  over  roads  or  other  obstacles.
@@ -1443,44 +1032,35 @@ capability  of  the  Hyperloop  to  withstand  atmospheric  pressure,  tube  wei
 earthquakes, winds, etc. Dampers will be incorporate between the pylons and
 tubes to isolate movements in the ground from the tube.
 
+![](images/hyperloop_alpha-28_1.jpg)
 
 **Figure 15. First mode shape of
 Hyperloop at 2.71Hz (magnified x1500).**
 
-
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-29_1.jpg)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-29_2.jpg)
-
+![](images/hyperloop_alpha-29_1.jpg)
 
 **Figure 16. Second mode shape of Hyperloop at
 3.42Hz (magnified x1500).**
 
+![](images/hyperloop_alpha-29_2.jpg)
 
 **Figure 17. Deformation at 1g Inertia in X (in.) (magnified x10).**
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-30_1.jpg)
- ![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-30_2.png)
-
+![](images/hyperloop_alpha-30_1.jpg)
 
 **Figure 18. Maximum
 principal stress at 1g Inertia in X (psi) (magnified x10).**
 
+![](images/hyperloop_alpha-30_2.png)
 
 **Figure 19.  Minimum principal stress at 1g Inertia in X (psi) (magnified x10).**
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-31_1.png)
-
+![](images/hyperloop_alpha-31_1.png)
 
 **Figure 20. Maximum
 shear stress at 1g Inertia in X (psi) (magnified x10).**
 
-**4.2.4. Station Construction**
+### 4.2.4. Station Construction
 
 The intention for Hyperloop stations is for them to be minimalist but practical
 and with a boarding process and layout much simpler than airports.
@@ -1509,9 +1089,6 @@ and unloading passenger luggage in order to maximize efficiency.
 The transit area at a Hyperloop terminal would be a large open area with two
 large airlocks signifying the entry and exit points for the capsules.  An arriving
 capsule would enter the incoming airlock, where the pressure is equalized with
-
-* * * * *
-
 the  station,  before  being  released  into  the  transit  area.    The  doors  of  the
 capsule  would  open,  and  the  passengers  could  disembark.    The  luggage  pod
 would  be  quickly  unloaded  by  the  Hyperloop  staff  or  separated  from  the
@@ -1529,8 +1106,9 @@ occurring in parallel with up to three capsules at a given station at any time.
 The expected cost for each station is expected to be around \$125 million for a
 total of \$250 million** **USD initially.
 
-**4.2.5. Cost
-**The  overall  cost  of  the  tube,  pillars,  vacuum  pumps  and  stations  is  thus
+### 4.2.5. Cost
+
+The  overall  cost  of  the  tube,  pillars,  vacuum  pumps  and  stations  is  thus
 expected  to  be  around  \$4.06  billion  USD  for  the  passenger  version  of
 Hyperloop.  This  does  not  include  the  cost  of  the  propulsion  linear  motors  or
 solar panels. The tube represents approximately 70% of
@@ -1541,7 +1119,8 @@ capsules  to  fit,  would  have  a  total  cost  including  the  tube,  pillars,
 pumps, and stations around \$5.31 billion USD. This minimal cost increase would
 allow a much more versatile Hyperloop system.
 
-**4.3. Propulsion**
+### 4.3. Propulsion
+
  The propulsion system has these basic requirements:
 
 1.  Accelerate  the  capsule  from  0  to  300  mph  (480  kph)  for  relatively  low
@@ -1563,9 +1142,6 @@ MW).  This  includes  the  power  needed  to  make  up  for  propulsion  motor
 efficiency  (including  elevation  changes),  aerodynamic  drag,  charging  the
 batteries to power on-board compressors, and vacuum pumps to keep the tube
 evacuated.  A  solar  array  covering  the  entire  Hyperloop  is  large  enough  to
-
-* * * * *
-
 provide  an  annual  average  of  76,000  hp  (57  MW),  significantly  more  than  the
 Hyperloop requires.
 
@@ -1593,12 +1169,7 @@ motor:
 lbf/ft (13 N/m) are inherently stabilizing. This simplifies the problem of
  keeping the rotor aligned in the air gap.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-34_1.jpg)
- Rotor (mounted to capsule)
- Stator (mounted to tube)
-
+![](images/hyperloop_alpha-34_1.jpg)
 
 **Figure 21. Rotor and stator 3D diagram**
 
@@ -1613,44 +1184,13 @@ factor seen by the inverters.
 The  inverters  are  physically  located  at  the  highest  speed  end  of  the  track  to
 minimize conductor cost.
 
-* * * * *
-
-6MW grid
- connection and grid
- tie inverter
- Solar system
- Distributed along length, 285MW peak power total
- Energy storage
- E = 36 MWhr
- PCONT = 37MW
- PPEAK = 52MW
- HVDC bus
- Traction inverters
- 65MVA each
- Linear motors for
- Solid-state switches
- arrival track
- M
- M
- M
- M
- M
- M
- M
- M
- Linear motors for
- departure track
- Low speed (300mph) end
- High speed (700mph) end
- Traction power = 20MW
- Traction power = 46MW
-
+![](images/hyperloop_alpha-35_1.png)
 
 **Figure 22. Linear accelerator concept for capsule acceleration and deceleration between 300**
 
 **and 760 mph (480 and 1,220 kph).**
 
-**4.3.1. Capsule Components (Rotor)**
+### 4.3.1. Capsule Components (Rotor)
 
 The  rotor  of  the  linear  accelerators  is  very simple  –  an  aluminum  blade  49  ft
 (15 m) long, 1.5 ft (0.45 m) tall, and 2 in. (50 mm) thick. Current flows mainly
@@ -1662,21 +1202,12 @@ combination  of  the  capsule  control  system  and  electromagnetic  centering
 forces allows the capsule to safely enter, stay within, and exit such a precise
 gap.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-36_1.png)
- Copper coils
- Air gap
-
- Rotor aluminum (mounted to capsule)
-
-****
- Stator iron (mounted to tube)
+![](images/hyperloop_alpha-36_1.png)
 
 **Figure 23. Magnetic field strength inside linear induction motor**
 
-**4.3.2. Tube Components (Stator)
-**
+### 4.3.2. Tube Components (Stator)
+
 The stator is mounted to the bottom of the tube over the entire 2.5 miles (4.0
 km) it takes to accelerate and decelerate between 300 and 760 mph (480 and
 1,220 km). It is approximately  1.6 ft (0.5 m) wide (including the air gap) and
@@ -1691,17 +1222,11 @@ simplifies  the  power  electronics  design.  The  two  halves  of  the  stator 
 bracing  to  resist  the  magnetic  forces  of  20  lbf/ft  (300N/m)  that  try  to  bring
  them together.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-37_1.jpg)
- Rotor
- Stator windings
- Stator iron
-
+![](images/hyperloop_alpha-37_1.jpg)
 
 **Figure 24. Cross section of rotor inside stator**
 
-**4.3.3. Energy Storage Components**
+### 4.3.3. Energy Storage Components
 
 Energy storage allows this linear accelerator to only draw its average power of
 8,000 hp (6 MW) (rather than the peak power of 70,000 hp or 52 MW) from its
@@ -1716,7 +1241,7 @@ the battery could
 be directly connected to the HVDC bus, eliminating the need for an additional
 DC/DC converter to connect it to the propulsion system.
 
-**4.3.4. Cost**
+### 4.3.4. Cost
 
 As described above, the propulsion elements on the capsule are limited to the
 rotor  and  not  expected  to  cost  any  more  than  \$3  million  USD  for  the  overall
@@ -1725,16 +1250,13 @@ the  track  and  for  the  inverters  to  drive  the  stator.  All  tube-side  p
 costs together for linear accelerators add up to \$140 million USD.
  This cost is roughly divided as followed:
  -  Stator and structure materials = 54%
-
-* * * * *
-
 -  Power electronics (traction inverters, grid tie inverters) = 33%
 -  Energy storage = 13%
 
 The solar array and associated electronics provide an average power of 28,000
 hp (21 MW) and are expected to cost approximately \$210 million USD.
 
-**4.3.5. Propulsion for Passenger Plus Vehicle System**
+### 4.3.5. Propulsion for Passenger Plus Vehicle System
 
 Compared  to  the  passenger-only  capsule,  the  passenger  plus  vehicle  capsule
 weighs more, requires a more powerful compressor, and has 50% higher total
@@ -1745,14 +1267,18 @@ the wider tubes (122,000 hp or 91 MW, on average) to provide this.
 
 The expected total cost for this larger propulsion system is \$691 million USD,
 divided as follows:
- -  66,000 hp (49 MW) (yearly average) solar array: \$490 million USD
 
- -  Propulsion system total: \$200 million USD
- o  Stator and structure materials = 47%
-o  Power electronics = 37%
-o  Energy storage = 16%
+*  66,000 hp (49 MW) (yearly average) solar array: \$490 million USD
 
-**4.4. Route**
+*  Propulsion system total: \$200 million USD
+
+*  Stator and structure materials = 47%
+
+*  Power electronics = 37%
+
+*  Energy storage = 16%
+
+### 4.4. Route
 
 The  Hyperloop  will  be  capable  of  traveling  between  Los  Angeles  and  San
 Francisco  in  approximately  35  minutes.  This  requirement  tends  to  size  other
@@ -1760,14 +1286,13 @@ portions of the system. Given the performance specification of the Hyperloop,
 a  route  has  been  devised  to  satisfy  this  design  requirement.  The  Hyperloop
 route should be based on several considerations, including:
 
-1.  Maintaining the tube as closely as possible to existing rights of way (e.g.,
- following the I-5).
+1.  Maintaining the tube as closely as possible to existing rights of way (e.g., following the I-5).
 
-2.  Limiting  the  maximum  capsule  speed  to  760  mph  (1,220  kph)  for
- aerodynamic considerations.
- 3.  Limiting accelerations on the passengers to 0.5g.
-4.  Optimizing  locations  of  the  linear  motor  tube  sections  driving  the
- capsules.
+2.  Limiting  the  maximum  capsule  speed  to  760  mph  (1,220  kph)  for aerodynamic considerations.
+
+3.  Limiting accelerations on the passengers to 0.5g.
+
+4.  Optimizing  locations  of  the  linear  motor  tube  sections  driving  the capsules.
 
 5.  Local  geographical  constraints,  including  location  of  urban  areas,
 
@@ -1776,8 +1301,6 @@ etc. The route must respect existing structures.
 
 For  aerodynamic  efficiency,  the  velocity  of  a  capsule  in  the  Hyperloop  is
 typically:
-
-* * * * *
 
 * 300 mph (480 kph) where local geography necessitates a tube bend radii
  \< 1.0 mile (1.6 km)
@@ -1793,15 +1316,12 @@ passengers,  the  capsule  and/or  tube  will  incorporate  a  mechanism  that  
 allow a degree of ‘banking’.
  The Hyperloop route was created by the authors using Google Earth.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-40_1.jpg)
-
+![](images/hyperloop_alpha-40_1.jpg)
 
 **Figure 25. Overview of Hyperloop route
 from Los Angeles to San Francisco.**
 
-**4.4.1. Route Optimization**
+### 4.4.1. Route Optimization
 
 In  order  to  avoid  bend  radii  that  would  lead  to  uncomfortable  passenger
 inertial accelerations and hence limit  velocity, it is necessary to optimize the
@@ -1812,30 +1332,31 @@ pylons to achieve elevation change or tunneling.
 15, and 30
 m,  respectively)  pylon  heights  to  raise  and  lower  the  Hyperloop  tube  over
 geographical obstacles. A total tunnel length of 15.2 miles (24.5 km) has been
-
-* * * * *
-
 included  in  this  optimization  where  extreme  local  gradients  (\>6%)  would
 preclude  the  use  of  pylons.  Tunneling  cost  estimations  are  estimated  at  \$50
 million  per  mile  (\$31  million  per  km).  The  small  diameter  of  the  Hyperloop
 tube should keep tunneling costs to a far
 more reasonable level than traditional
 automotive and rail tunnels.
+
  The route has been divided into the following sections:
+
 * Los Angeles/Grapevine – South and North
 * I-5
 * I-580/San Francisco Bay
+
  *Summary*
 
-•  300 mph (480 kph) for the Los Angeles Grapevine South section at 0.5g.
+*  300 mph (480 kph) for the Los Angeles Grapevine South section at 0.5g.
  Total time of 167 seconds
 
-•  555 mph (890 kph) for the Los Angeles Grapevine North section at 0.5g.
+*  555 mph (890 kph) for the Los Angeles Grapevine North section at 0.5g.
  Total travel time of 435 seconds
- •  760 mph (1,220 kph ) along I-5 at 0.5g.
+
+*  760 mph (1,220 kph ) along I-5 at 0.5g.
  Total travel time of 1,518 seconds
 
-•  555  mph  (890  kph)  along  I-580  slowing  to  300  mph  (480  kph)  into  San
+*  555  mph  (890  kph)  along  I-580  slowing  to  300  mph  (480  kph)  into  San
  Francisco.
 
  Total travel time of 2,134 seconds (35 minutes)
@@ -1843,23 +1364,18 @@ automotive and rail tunnels.
 The  velocity  [(Figure  26)  ](hyperloop_alpha.html#42)along  the  Hyperloop  and  distance  [(Figure  27)  ](hyperloop_alpha.html#43)as  a
 function of time summarize the route.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-42_1.png)
-
+![](images/hyperloop_alpha-42_1.png)
 
 **Figure 26. Velocity of capsule as a function of time
 from Los Angeles departure.**
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-43_1.png)
-
+![](images/hyperloop_alpha-43_1.png)
 
 **Figure 27. Distance of capsule as a function of time
 from Los Angeles departure.**
 
-**4.4.1.1. Los Angeles/Grapevine - South**
+### 4.4.1.1. Los Angeles/Grapevine - South
+
  *Visualization* -
  The  preliminary  route  is  shown  in  yellow.  Bend  radii  are
 shown  in  red.  The  green  dashed  line  delineates  the
@@ -1867,51 +1383,30 @@ north/south Grapevine definition in this document.
  *Route* -
  Follows I-5 through Santa Clarita and Castaic.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-44_1.jpg)
-
+![](images/hyperloop_alpha-44_1.jpg)
 
 **Figure 28. Los Angeles/Grapevine South Section of
 proposed Hyperloop route.**
 
 **Table 3. Los Angeles/Grapevine South data at 300 mph (480 kph).**
 
-**Criteria**
+    Criteria                    0.5g Acceleration
+    Min. bend radius at        2.28 miles (3.67 km)
+    300 mph (483 kph)
+    Section Distance           13.4 miles (21.6 km)
+    Journey time               167.6 seconds
+    Tunnel distance            1.0 miles (1.61 km)
+    No. of 20 ft (6 m)         563
+    pylons
+    No. of 50 ft (15 m)         80
+    pylons
+    No. of 100 ft (30 m)        12
+    Pylons
+    Additional length          1.20 miles (1.93 km)
+    Required
 
-**0.5g**
+### 4.4.1.2. Los Angeles/Grapevine – North
 
-**  Acceleration**
- Min. bend radius at
- 300 mph (483 kph)
- 2.28 miles
- (3.67 km)
- Section Distance
- 13.4 miles
- (21.6 km)
- Journey time
- 167.6 seconds
- Tunnel distance
- 1.0 miles
- (1.61 km)
-
-* * * * *
-
-No. of 20 ft (6 m)
- 563
- pylons
-No. of 50 ft (15 m)
- pylons
- 80
- No. of 100 ft (30 m)
- 12
- Pylons
-Additional length
- Required
- 1.20 miles
- (1.93 km)
-
-**4.4.1.2. Los Angeles/Grapevine – North**
  *Visualization* -
  The  preliminary  route  is  shown  in  yellow.  Bend  radii  are
 shown  in  red.  The  green  dashed  line  delineates  the
@@ -1920,97 +1415,59 @@ north/south Grapevine definition in this document.
  Significant  deviation  from  I-5  in  order  to  increase  bend
 radius and develop straight sections.
 
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-46_1.jpg)
-
+![](images/hyperloop_alpha-46_1.jpg)
 
 **Figure 29. Los Angeles/Grapevine North Section of
 proposed Hyperloop route.**
 
 **Table 4. Los Angeles/Grapevine North data at 555 mph (890 kph).**
 
-**Criteria**
+    Criteria                   0.5g Acceleration
+    Min. bend radius at        7.80 miles (12.6 km)
+    555 mph (890 kph)
+    Distance                   40.0 miles (64.4 km)
+    Journey time               267.4 seconds
+    Tunnel distance            10.7 miles (17.2 km)
+    No. of 20 ft (6 m)         492
+    Pylons
+    No. of 50 ft (15 m)        260
+    Pylons
+    No. of 100 ft (30 m)       795
+    Pylons
+    Additional length          24 miles (38.6 km)
+    required
 
-**0.5g**
+### 4.4.1.3. I-5
 
-**Acceleration**
- Min. bend radius at
- 555 mph (890 kph)
- 7.80 miles
- (12.6 km)
- Distance
- 40.0 miles
- (64.4 km)
- Journey time
- 267.4 seconds
- Tunnel distance
- 10.7 miles
- (17.2 km)
-
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-47_1.jpg)
- No. of 20 ft (6 m)
- Pylons
- 492
- No. of 50 ft (15 m)
- Pylons
- 260
- No. of 100 ft (30 m)
- Pylons
- 795
- Additional length
- required
- 24 miles
- (38.6 km)
-
-**4.4.1.2. I-5**
  *Visualization* -
  The  preliminary  route  is  shown  in  yellow.  Bend  radii  are
 shown in red.
  *Route* -
  Follows I-5 to minimize land/right of way purchase costs.
 
+![](images/hyperloop_alpha-47_1.jpg)
 
 **Figure 30. I-5 Section of proposed Hyperloop route.**
 
-* * * * *
-
 **Table 5. I-5 Section data at 760 mph (1,120 kph).**
 
-**Criteria**
+    Criteria                   0.5g Acceleration
+    Min. bend radius at 760      14.6 miles (23.5 km)
+    mph (1,220 kph)
+    Distance                     227 miles (365 km)
+    Journey time                 1,173.0 seconds
+    Tunnel distance              0 miles (0 km)
+    No. of 20 ft (6 m)           10,930
+    pylons
+    No. of 50 ft (15 m)          1,056
+    pylons
+    No. of 100 ft (30 m)         0
+    pylons
+    Additional length            14 miles (22.5 km)
+    required
 
-**0.5g**
+### 4.4.1.4. I-580/San Francisco Bay
 
-**Acceleration**
- Min. bend radius at 760
-mph (1,220 kph)
- 14.6 miles
- (23.5 km)
- Distance
- 227 miles
- (365 km)
- Journey time
- 1,173.0 seconds
- Tunnel distance
- 0 miles
- (0 km)
- No. of 20 ft (6 m)
- pylons
- 10,930
- No. of 50 ft (15 m)
- pylons
- 1,056
- No. of 100 ft (30 m)
-pylons
- 0
- Additional length
- required
- 14 miles
- (22.5 km)
-
-**4.4.1.3. I-580/San Francisco Bay**
  *Visualization* -
  The  preliminary  route  is  shown  in  yellow.  Bend  radii  are
 shown in red.
@@ -2019,64 +1476,34 @@ shown in red.
 Deviation  from  I-580  West  of  Dublin  in  order  to  develop
 straight sections.
 
-
-
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-49_1.jpg)
-
-****
+![](images/hyperloop_alpha-49_1.jpg)
 
 **Figure 31. I-580/San Francisco Bay Section of
 proposed Hyperloop route.**
 
 **Table 6. I-580/San Francisco Bay Section data at
-300, 555, and 760 mph (480, 890, and 1,120**
+300, 555, and 760 mph (480, 890, and 1,120 kph, respectively).**
 
-**kph, respectively).**
+    Criteria                  0.5g Acceleration
+    Min. bend radius at        2.28 miles (3.67 km)
+    300 mph (480 kph)
+    Min. bend radius at        7.80 miles (12.55 km)
+    555 mph (890 kph)
+    Min. bend radius at        14.6 miles (23.5 km)
+    760 mph (1,220 kph)
+    Distance                   73.9 miles (119 km)
+    Journey time               626.0 seconds
+    Tunnel distance            3.5 miles (5.6 km)
+    No. of 20 ft (6 m)         2,783
+    pylons
+    No. of 50 ft (15 m)        775
+    pylons
+    No. of 100 ft (30 m)       159
+    pylons
+    Additional length          5.7 miles (9.2 km)
+    required
 
-**Criteria**
-
-**0.5g**
-
-**Acceleration**
- Min. bend radius at
- 300 mph (480 kph)
- 2.28 miles
- (3.67 km)
- Min. bend radius at
- 555 mph (890 kph)
- 7.80 miles
- (12.55 km)
- Min. bend radius at
- 760 mph (1,220 kph)
- 14.6 miles
- (23.5 km)
- Distance
- 73.9 miles
- (119 km)
- Journey time
- 626.0 seconds
- Tunnel distance
- 3.5 miles
- (5.6 km)
- No. of 20 ft (6 m)
- pylons
- 2,783
- No. of 50 ft (15 m)
- pylons
- 775
- No. of 100 ft (30 m)
- pylons
- 159
- Additional length
- required
- 5.7 miles
- (9.2 km)
-
-* * * * *
-
-**4.4.3. Station Locations**
+### 4.4.3. Station Locations
 
 The  major  stations  for  Hyperloop  are  suggested  based  on  high  traffic  regions
 between  major  cities.  The  largest  cities  by  metro  population  in  California
@@ -2085,40 +1512,19 @@ considered for station locations.
 
 **Table 7. Largest cities in California by 2013 population.**
 
-**City**
-
-**Population**
-
-****
-
-**(millions)**
- Los Angeles
- 18.1
- San
- Francisco/San
- 8.4
- Jose
- San Diego
- 3.1
- Sacramento
- 2.6
- Fresno
- 1.1
-
-* * * * *
-
-![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-51_1.jpg)
+    City                   Population (millions)
+    Los Angeles               18.1
+    San Francisco/San Jose    8.4
+    San Diego                 3.1
+    Sacramento                2.6
+    Fresno                    1.1
 
 Stations at these major population centers are considered for Hyperloop.  One
 additional  traffic  corridor  to  consider  is  between  Los  Angeles,  California  and
 Las Vegas, Nevada with a metro population of 2.1 million. Significant traffic is
 present through this corridor on a weekly basis.
 
-**Suggested main route
-Suggested main stations
-Proposed branches
-Proposed branch stations**
-
+![](images/hyperloop_alpha-51_1.jpg)
 
 **Figure 32. Suggested Hyperloop route map (map courtesy of
 Google Maps).**
@@ -2131,42 +1537,40 @@ decreased travel time and decreased travel cost.
 
 Additional Hyperloop stations are suggested considered at the following major
 population centers:
- 1.  San Diego, California:
- a.  Connects to Los Angeles, California main station.
-b.  Capsule departures every 5 minutes.
-c.  Transports around 3 million people per year.
- 2.  Las Vegas, Nevada:
 
-* * * * *
+    1.  San Diego, California:
 
-a.  Connects to Los Angeles, California main station.
-b.  Uses a portion of the San Diego branch route near Los Angeles and
- tube branches near San Bernardino, California.
- c.  Capsule departures every 8 minutes.
-d.  Transports around 1.8 million people per year.
- 3.  Sacramento, California:
- a.  Connects to San Francisco, California main station.
-b.  Uses  a  portion  of  the  main  route  near  San  Francisco  and  tube
- branches near Stockton, California.
- c.  Capsule departures every 15 minutes.
-d.  Transports around 1 million people per year.
- 4.  Fresno, California:
+    a.  Connects to Los Angeles, California main station.
+    b.  Capsule departures every 5 minutes.
+    c.  Transports around 3 million people per year.
 
-a.  Connects  to  both  San  Francisco,  California  and  Los  Angeles,
- California main stations.
- b.  Los Angeles bound travelers:
+    2.  Las Vegas, Nevada:
 
-i.  Uses  the  main  route  closer  to  San  Francisco  plus  a  small
- branch along State Route 41 near Fresno.
- ii.  Capsule departures every 15 minutes.
- iii.  Transports around 1 million people per year.
- c.  San Francisco bound travelers:
- i.  Uses  the  main  route  closer  to  Los  Angeles  plus  a  small
- branch along State Route 41 near Fresno.
- ii.  Capsule departures every 30 minutes.
- iii.  Transports around 0.5 million people per year.
+    a.  Connects to Los Angeles, California main station.
+    b.  Uses a portion of the San Diego branch route near Los Angeles and tube branches near San Bernardino, California.
+    c.  Capsule departures every 8 minutes.
+    d.  Transports around 1.8 million people per year.
 
-**4.5. Safety and Reliability**
+    3.  Sacramento, California:
+
+    a.  Connects to San Francisco, California main station.
+    b.  Uses  a  portion  of  the  main  route  near  San  Francisco  and  tube branches near Stockton, California.
+    c.  Capsule departures every 15 minutes.
+    d.  Transports around 1 million people per year.
+
+    4.  Fresno, California:
+
+    a.  Connects  to  both  San  Francisco,  California  and  Los  Angeles, California main stations.
+    b.  Los Angeles bound travelers:
+        i.  Uses  the  main  route  closer  to  San  Francisco  plus  a  small branch along State Route 41 near Fresno.
+        ii.  Capsule departures every 15 minutes.
+        iii.  Transports around 1 million people per year.
+    c.  San Francisco bound travelers:
+        i.  Uses  the  main  route  closer  to  Los  Angeles  plus  a  small branch along State Route 41 near Fresno.
+        ii.  Capsule departures every 30 minutes.
+        iii.  Transports around 0.5 million people per year.
+
+### 4.5. Safety and Reliability
 
 The  design  of  Hyperloop  has  been  considered  from  the  start  with  safety  in
 mind.    Unlike  other  modes  of  transport,  Hyperloop  is  a  single  system  that
@@ -2183,13 +1587,10 @@ should be considered relative to other forms of transportation.  In many cases
 Hyperloop is intrinsically safer than airplanes, trains, or
 automobiles.** **
 
-**4.5.1. Onboard Passenger Emergency**
+### 4.5.1. Onboard Passenger Emergency
 
 All capsules would have direct radio contact with station operators in case of
 emergencies,  allowing  passengers  to  report  any  incident,  to  request  help  and
-
-* * * * *
-
 to  receive  assistance.  In  addition,  all  capsules  would  be  fitted  with  first  aid
 equipment.
 
@@ -2208,7 +1609,7 @@ cleared, airplane landed, taxi to a gate, and doors opened.  An emergency in a
 Hyperloop capsule simply requires the system to complete the planned journey
 and meet emergency personnel at the destination.
 
-**4.5.2. Power Outage**
+### 4.5.2. Power Outage
 
 The vast majority of the Hyperloop travel distance is spent coasting and so the
 capsule does not require continuous power to travel. The capsule life support
@@ -2226,7 +1627,7 @@ In summary, all journeys would be completed as expected from the passenger’s
 perspective.    Normal  travel  schedules  would  be  resumed  after  power  was
 restored.
 
-**4.5.2. Capsule Depressurization**
+### 4.5.3. Capsule Depressurization
 
 Hyperloop  capsules  will  be  designed  to  the  highest  safety  standards  and
 manufactured  with  extensive  quality  checks  to  ensure  their  integrity.  In  the
@@ -2239,13 +1640,11 @@ service.  Safety of the onboard air supply in Hyperloop would be very similar to
 aircraft, and can take advantage of decades of development in similar
 systems.
 
-* * * * *
-
 In the unlikely event of a large scale capsule depressurization, other capsules
 in the tube would automatically begin emergency braking whilst the Hyperloop
 tube would undergo rapid re-pressurization along its entire length.
 
-**4.5.3. Capsule Stranded in Tube**
+### 4.5.4. Capsule Stranded in Tube
 
 A  capsule  becoming  stranded  in  the  Hyperloop  tube  is  highly  unlikely  as  the
 capsule  coasts  the  majority  of  the  distance  at  high  speed  and  so  there  is  no
@@ -2261,7 +1660,7 @@ small onboard electric motors to power deployed wheels.
 All  capsules  would  be  equipped  with  a  reserve  air  supply  great  enough  to
 ensure the safety of all passengers for a worst case scenario event.
 
-**4.5.4. Structural Integrity of the Tube in Jeopardy**
+### 4.5.5. Structural Integrity of the Tube in Jeopardy
 
 A minor depressurization of the tube is unlikely to affect Hyperloop capsules or
 passengers  and  would  likely  be  overcome  by  increased  vacuum  pump  power.
@@ -2272,7 +1671,7 @@ In  the  event  of  a  large  scale  leak,  pressure  sensors  located  along  t
 would automatically communicate with all capsules to deploy their emergency
 mechanical braking systems.
 
-**4.5.5. Earthquakes**
+### 4.5.6. Earthquakes
 
 California is no stranger to earthquakes and transport systems and all built with
 earthquakes  in  mind.  Hyperloop  would  be  no  different  with  the  entire  tube
@@ -2283,27 +1682,25 @@ It  is  also  likely  that  in  the  event  of  a  severe  earthquake,  Hyperloo
 would be commanded remotely to actuate their mechanical emergency braking
 systems.
 
-**4.5.6. Human Related Incidents**
+### 4.5.7. Human Related Incidents
 
 Hyperloop  would  feature  the  same  high  level  of  security  used  at  airports.
 However,  the  regular  departure  of  Hyperloop  capsules  would  result  in  a
 steadier and faster flow of passengers through security screening compared to
-
-* * * * *
-
 airports.  Tubes located on pylons would limit access to the critical elements of
 the system.   Multiple redundant power sources and vacuum pumps would limit
 the impact of any single element.
 
-**4.5.7. Reliability
-**The Hyperloop system comprising all infrastructure, mechanical,
+### 4.5.8. Reliability
+
+The Hyperloop system comprising all infrastructure, mechanical,
 electrical, and
 software components will be designed so that it is reliable, durable, and fault
 tolerant  over  its  service  life  (100  years),  while  maintaining  safety  levels  that
 match or exceed the safety standard of
 commercial air transportation.
 
-**4.6. Cost**
+### 4.6. Cost
 
 The total cost of the Hyperloop passenger transportation system as outlined is
 less  than  \$6  billion  USD  [(Table  8).](hyperloop_alpha.html#55)  The  passenger  plus  vehicle  version  of
@@ -2312,199 +1709,67 @@ outlined as \$7.5 billion USD[ (Table 9).](hyperloop_alpha.html#55)
 
 **Table 8. Total cost of the Hyperloop passenger transportation system.**
 
-**Cost**
+    Component                 Cost (million USD)
+    Capsule                      54 (40 capsules)
+    Capsule Structure & Doors     9.8
+    Interior & Seats             10.2
+    Compressor & Plumbing        11
+    Batteries & Electronics       6
+    Propulsion                    5
+    Suspension & Air Bearings     8
+    Components Assembly           4
 
-**Component**
- (million USD)
+    Tube                      5,410
+    Tube Construction           650
+    Pylon Construction        2,550
+    Tunnel Construction         600
+    Propulsion                  140
+    Solar Panels & Batteries    210
+    Station & Vacuum Pumps      260
+    Permits & Land            1,000
 
-**Capsule**
+    Cost Margin                 536
 
-**54** (40 capsules)
-
-**Capsule Structure & Doors**
-
-**9.8**
-
-**Interior & Seats**
-
-**10.2**
-
-**Compressor & Plumbing**
-
-**11**
-
-**Batteries & Electronics**
-
-**6**
-
-**Propulsion**
-
-**5**
-
-**Suspension & Air Bearings**
-
-**8**
-
-**Components Assembly**
-
-**4**
-
-**Tube**
-
-**5,410**
-
-**Tube Construction**
-
-**650**
-
-**Pylon Construction**
-
-**2,550**
-
-**Tunnel Construction**
-
-**600**
-
-**Propulsion**
-
-**140**
-
-**Solar Panels & Batteries**
-
-**210**
-
-**Station & Vacuum Pumps**
-
-**260**
-
-**Permits & Land**
-
-**1,000**
-
-**Cost Margin**
-
-**536**
-
-**Total**
-
-**6,000**
+    Total                     6,000
 
 **Table 9. Total cost of the Hyperloop passenger plus vehicle transportation system.**
 
-**Cost**
+    Component                 Cost (million USD)
+    Cargo Capsule                  30.5 (20 capsules)
+    Capsule Structure & Doors       5.5
+    Interior & Seats                3.7
+    Compressor & Plumbing           6
+    Batteries, Motor & Electronics  4
+    Propulsion                      3
+    Suspension & Air Bearings       5.3
+    Components Assembly             3
 
-**Component**
- (million USD)
+    Passenger Only Capsule         40.5 (30 capsules)
+    Capsule Structure & Doors       7.4
+    Interior & Seats                7.6
+    Compressor & Plumbing           8.2
+    Batteries, Motor & Electronics  4.5
+    Propulsion                      3.8
+    Suspension & Air Bearings       6
+    Components Assembly             3
 
-**Cargo Capsule**
+    Tube                        7,000
+    Tube Construction           1,200
+    Pylon Construction          3,150
+    Tunnel Construction           700
+    Propulsion                    200
+    Solar Panels & Batteries      490
+    Station & Vacuum Pumps        260
+    Permits & Land              1,000
 
-**30.5** (20 capsules)
+    Cost Margin                   429
 
-**Capsule Structure & Doors**
-
-**5.5**
-
-**Interior & Seats**
-
-**3.7**
-
-* * * * *
-
-**Compressor & Plumbing**
-
-**6**
-
-**Batteries, Motor & Electronics**
-
-**4**
-
-**Propulsion**
-
-**3**
-
-**Suspension & Air Bearings**
-
-**5.3**
-
-**Components Assembly**
-
-**3**
-
-**Passenger Only Capsule**
-
-**40.5** (30 capsules)
-
-**Capsule Structure & Doors**
-
-**7.4**
-
-**Interior & Seats**
-
-**7.6**
-
-**Compressor & Plumbing**
-
-**8.2**
-
-**Batteries, Motor & Electronics**
-
-**4.5**
-
-**Propulsion**
-
-**3.8**
-
-**Suspension & Air Bearings**
-
-**6**
-
-**Components Assembly**
-
-**3**
-
-**Tube**
-
-**7,000**
-
-**Tube Construction**
-
-**1,200**
-
-**Pylon Construction**
-
-**3,150**
-
-**Tunnel Construction**
-
-**700**
-
-**Propulsion**
-
-**200**
-
-**Solar Panels & Batteries**
-
-**490**
-
-**Station & Vacuum Pumps**
-
-**260**
-
-**Permits & Land**
-
-**1,000**
-
-**Cost Margin**
-
-**429**
-
-**Total**
-
-**7,500**
+    Total                       7,500
 
 
-**6. Conclusions
-**A high speed transportation system known as Hyperloop has been developed in
+### 6. Conclusions
+
+A high speed transportation system known as Hyperloop has been developed in
 this  document.  The  work  has  detailed  two  version  of  the  Hyperloop:  a
 passenger  only  version  and  a  passenger  plus  vehicle  version.  Hyperloop  could
 transport people, vehicles, and freight between Los Angeles and San Francisco
@@ -2524,13 +1789,10 @@ could likely reduce this price.
 
 The  intent  of  this  document  has  been  to  create  a  new  open  source  form  of
 transportation that could revolutionize travel. The authors welcome feedback
-
-* * * * *
-
 and will incorporate it into future revisions of the Hyperloop project, following
 other open source models such as Linux.
 
-**7. Future Work**
+### 7. Future Work
 
 Hyperloop  is  considered  an  open  source  transportation  concept.  The  authors
 encourage all members of
@@ -2555,5 +1817,3 @@ to:
 
 Feedback is welcomed on these or any useful aspects of the Hyperloop design.
 E-mail feedback to[ hyperloop@spacex.com ](mailto:hyperloop@spacex.com)o[r hyperloop@teslamotors.com.](mailto:hyperloop@teslamotors.com)
-
-* * * * *
