@@ -2,7 +2,7 @@ Note: This was translated from PDF by [@pooyak](https://github.com/pooyak/hyperl
 
 # Hyperloop Alpha
 
-![](images/hyperloop_alpha-1_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-1_1.jpg)
 
 **Intro**
 
@@ -349,7 +349,7 @@ Francisco.  Options  are  also  included  to  increase  the  transportation  sys
 other  major  population  centers  across  California.  It  is  also  worth  noting  the
 energy cost of this system is less than any currently existing mode of transport
 
-![](images/hyperloop_alpha-9_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-9_1.png)
 
 [(Figure  1).](hyperloop_alpha.html#9)  The  only  system  that  comes  close  to  matching  the  low  energy
 requirements of Hyperloop is the fully electric Tesla Model S.
@@ -403,11 +403,11 @@ a.  There will be a station at Los Angeles and San Francisco. Several
 b.  The  majority  of  the  route  will  follow  I-5  and  the  tube  will  be
  constructed in the median.
 
-![](images/hyperloop_alpha-10_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-10_1.png)
 
 **Figure 2. Hyperloop conceptual diagram.**
 
-![](images/hyperloop_alpha-11_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-11_1.jpg)
 
 **Figure 3. Hyperloop tube stretching from Los Angeles to San Francisco.**
 
@@ -467,7 +467,7 @@ and  also  reduces  power  requirements  for  the  capsule.  The  capsules  trav
 The proposed capsule geometry houses several distinct systems to reside within
 the outer mold line[ (Figure 4).](hyperloop_alpha.html#12)
 
-![](images/hyperloop_alpha-12_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-12_1.png)
 
 **Figure 4. Hyperloop passenger capsule subsystem
 notional locations (not to scale).**
@@ -478,11 +478,11 @@ In order to optimize the capsule speed and performance, the frontal area has
 been  minimized  for  size  while  maintaining  passenger  comfort  [(Figure  5  ](hyperloop_alpha.html#13)and
 [Figure 6).](hyperloop_alpha.html#14)
 
-![](images/hyperloop_alpha-13_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-13_1.jpg)
 
 **Figure 5. Hyperloop passenger transport capsule conceptual design sketch.**
 
-![](images/hyperloop_alpha-14_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-14_1.jpg)
 
 **Figure 6. Hyperloop passenger transport capsule conceptual design rendering.**
 
@@ -492,7 +492,7 @@ propulsion.  Aerodynamic  simulations  have  demonstrated  the  validity  of  th
 ‘compressor
 within a tube’ concept [(Figure 7).](hyperloop_alpha.html#14)
 
-![](images/hyperloop_alpha-14_2.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-14_2.png)
 
 **Figure 7. Streamlines for capsule traveling at high subsonic velocities inside Hyperloop.**
 
@@ -546,12 +546,12 @@ is  expected  to  be  near  5,500  lb  (2,500  kg)  including  the  seats,  rest
 systems,  interior  and  door  panels,  luggage  compartments,  and  entertainment displays. The overall cost of the interior components is targeted to be no more
 than \$255,000.
 
-![](images/hyperloop_alpha-16_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-16_1.jpg)
 
 **Figure 8. Hyperloop passenger capsule version with doors open at
 the station.**
 
-![](images/hyperloop_alpha-16_2.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-16_2.jpg)
 
 **Figure 9. Hyperloop passenger capsule version cutaway with passengers onboard.**
  *Hyperloop Passenger Plus Vehicle Capsule *
@@ -613,7 +613,7 @@ the travel time with added reserve backup power.
 c.  Onboard  batteries  are  changed  at  each  stop  and  charged  at  the
  stations.
 
-![](images/hyperloop_alpha-18_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-18_1.png)
 
 **Figure 10. Compressor schematic for passenger capsule.**
  *Hyperloop Passenger Plus Vehicle Capsule *
@@ -658,7 +658,7 @@ the travel time with added reserve backup power.
 c.  Onboard  batteries  are  changed  at  each  stop  and  charged  at  the
  stations.
 
-![](images/hyperloop_alpha-19_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-19_1.png)
 
 **Figure 11. Compressor schematic
 for passenger plus vehicle capsule.**
@@ -674,7 +674,7 @@ these  conventional  options  is  an  air  bearing  suspension.  Air  bearings  
 stability  and  extremely  low  drag  at  a  feasible  cost  by  exploiting  the  ambient
 atmosphere in the tube.
 
-![](images/hyperloop_alpha-20_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-20_1.jpg)
 
 **Figure 12: Schematic of
 air bearing skis that support the capsule.**
@@ -863,7 +863,7 @@ pumps  decreases  exponentially  as  the  pressure  is  reduced  [(Figure  13),]
 further  benefits  from  reducing  tube  pressure  would  be  offset  by  increased
 pumping complexity.
 
-![](images/hyperloop_alpha-24_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-24_1.png)
 
 **Figure 13. Typical vacuum pump
 speed for functional pressure range.**
@@ -903,7 +903,7 @@ ensures sufficient mass air flow around and through the capsule at all operating
 speeds. Any air that cannot pass around the annulus between the capsule and
 tube is bypassed using the onboard compressor in each capsule.
 
-![](images/hyperloop_alpha-25_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-25_1.jpg)
 
 **Figure 14. Hyperloop capsule in tube cutaway with attached solar arrays.**
  *Passenger Hyperloop Tube *
@@ -1032,30 +1032,30 @@ capability  of  the  Hyperloop  to  withstand  atmospheric  pressure,  tube  wei
 earthquakes, winds, etc. Dampers will be incorporate between the pylons and
 tubes to isolate movements in the ground from the tube.
 
-![](images/hyperloop_alpha-28_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-28_1.jpg)
 
 **Figure 15. First mode shape of
 Hyperloop at 2.71Hz (magnified x1500).**
 
-![](images/hyperloop_alpha-29_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-29_1.jpg)
 
 **Figure 16. Second mode shape of Hyperloop at
 3.42Hz (magnified x1500).**
 
-![](images/hyperloop_alpha-29_2.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-29_2.jpg)
 
 **Figure 17. Deformation at 1g Inertia in X (in.) (magnified x10).**
 
-![](images/hyperloop_alpha-30_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-30_1.jpg)
 
 **Figure 18. Maximum
 principal stress at 1g Inertia in X (psi) (magnified x10).**
 
-![](images/hyperloop_alpha-30_2.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-30_2.png)
 
 **Figure 19.  Minimum principal stress at 1g Inertia in X (psi) (magnified x10).**
 
-![](images/hyperloop_alpha-31_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-31_1.png)
 
 **Figure 20. Maximum
 shear stress at 1g Inertia in X (psi) (magnified x10).**
@@ -1169,7 +1169,7 @@ motor:
 lbf/ft (13 N/m) are inherently stabilizing. This simplifies the problem of
  keeping the rotor aligned in the air gap.
 
-![](images/hyperloop_alpha-34_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-34_1.jpg)
 
 **Figure 21. Rotor and stator 3D diagram**
 
@@ -1184,7 +1184,7 @@ factor seen by the inverters.
 The  inverters  are  physically  located  at  the  highest  speed  end  of  the  track  to
 minimize conductor cost.
 
-![](images/hyperloop_alpha-35_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-35_1.png)
 
 **Figure 22. Linear accelerator concept for capsule acceleration and deceleration between 300**
 
@@ -1202,7 +1202,7 @@ combination  of  the  capsule  control  system  and  electromagnetic  centering
 forces allows the capsule to safely enter, stay within, and exit such a precise
 gap.
 
-![](images/hyperloop_alpha-36_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-36_1.png)
 
 **Figure 23. Magnetic field strength inside linear induction motor**
 
@@ -1222,7 +1222,7 @@ simplifies  the  power  electronics  design.  The  two  halves  of  the  stator 
 bracing  to  resist  the  magnetic  forces  of  20  lbf/ft  (300N/m)  that  try  to  bring
  them together.
 
-![](images/hyperloop_alpha-37_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-37_1.jpg)
 
 **Figure 24. Cross section of rotor inside stator**
 
@@ -1316,7 +1316,7 @@ passengers,  the  capsule  and/or  tube  will  incorporate  a  mechanism  that  
 allow a degree of ‘banking’.
  The Hyperloop route was created by the authors using Google Earth.
 
-![](images/hyperloop_alpha-40_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-40_1.jpg)
 
 **Figure 25. Overview of Hyperloop route
 from Los Angeles to San Francisco.**
@@ -1364,12 +1364,12 @@ automotive and rail tunnels.
 The  velocity  [(Figure  26)  ](hyperloop_alpha.html#42)along  the  Hyperloop  and  distance  [(Figure  27)  ](hyperloop_alpha.html#43)as  a
 function of time summarize the route.
 
-![](images/hyperloop_alpha-42_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-42_1.png)
 
 **Figure 26. Velocity of capsule as a function of time
 from Los Angeles departure.**
 
-![](images/hyperloop_alpha-43_1.png)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-43_1.png)
 
 **Figure 27. Distance of capsule as a function of time
 from Los Angeles departure.**
@@ -1383,7 +1383,7 @@ north/south Grapevine definition in this document.
  *Route* -
  Follows I-5 through Santa Clarita and Castaic.
 
-![](images/hyperloop_alpha-44_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-44_1.jpg)
 
 **Figure 28. Los Angeles/Grapevine South Section of
 proposed Hyperloop route.**
@@ -1415,7 +1415,7 @@ north/south Grapevine definition in this document.
  Significant  deviation  from  I-5  in  order  to  increase  bend
 radius and develop straight sections.
 
-![](images/hyperloop_alpha-46_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-46_1.jpg)
 
 **Figure 29. Los Angeles/Grapevine North Section of
 proposed Hyperloop route.**
@@ -1445,7 +1445,7 @@ shown in red.
  *Route* -
  Follows I-5 to minimize land/right of way purchase costs.
 
-![](images/hyperloop_alpha-47_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-47_1.jpg)
 
 **Figure 30. I-5 Section of proposed Hyperloop route.**
 
@@ -1476,7 +1476,7 @@ shown in red.
 Deviation  from  I-580  West  of  Dublin  in  order  to  develop
 straight sections.
 
-![](images/hyperloop_alpha-49_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-49_1.jpg)
 
 **Figure 31. I-580/San Francisco Bay Section of
 proposed Hyperloop route.**
@@ -1524,7 +1524,7 @@ additional  traffic  corridor  to  consider  is  between  Los  Angeles,  Califor
 Las Vegas, Nevada with a metro population of 2.1 million. Significant traffic is
 present through this corridor on a weekly basis.
 
-![](images/hyperloop_alpha-51_1.jpg)
+![](https://github.com/OpenHyperloop/OpenHyperloop/raw/master/OriginalDocument/images/hyperloop_alpha-51_1.jpg)
 
 **Figure 32. Suggested Hyperloop route map (map courtesy of
 Google Maps).**
