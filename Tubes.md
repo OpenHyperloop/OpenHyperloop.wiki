@@ -16,6 +16,16 @@ The tubes can be either:
 
 2. Crane lifted one by one by being bolted on to the end of an existing tube already attached to the pylons
 
+Other things to consider in the tube, but not yet shown in my sketch below is the tube should:
+
+1. Be able to host the magnets that will move the train forward.
+2. Have a place for sensors for air pressure, etc.
+3. ~~Have a place to attach on the top the solar panels~~ (these are now shown on my sketch diagram with the hooks on top)
+4. Have a section on the side to host electronic like inverter for the solar panels, battery, wiring etc.
+5. Have a cable conduit to be able to transport commands and telemetry for that tube section transport command can control magnets on the tube section, give feedback on how much energy is being gathered by the solar panel.
+
+For most of these, I plan on adding a compartment along the bottom and adding about 4" or so to the height of the tube to accommodate this extra equipment.  Also, I need to show the fact that the tube is designed to be split in half and shipped in two parts to avoid oversized width permits.
+
 ## Sketch
 
 ![](https://raw.github.com/OpenHyperloop/OpenHyperloop/master/Tubes/Sketches/StraightTube.png)
@@ -57,4 +67,3 @@ Also, I think the tubes should have some type of basic ladder structure going ov
     - So I think any line branching requires stopping at a mid-line station, or at least airlocks and greatly slowing.
     - Thanks for the feedback! I'm not 100% sure about the 'Y' design either. It would primarily be for straight sections so the pod wouldn't be banking and in order to go through the bend section, not the straight section, I was envisioning some type of mechanical mechanism in the 'Y' that would guide the pod to the correct area. (OpenHyperloop)
     - I do admit, it's quite risky, so we may have to stick with transfers at stations, or make 'mini' stations where we want to do a 'Y' (no unloading or loading of passengers). This would require all traffic to slow down into a 'station' that would decide if our pod is destined to route A or route B then move us into the correct output tube. (OpenHyperloop)
-
