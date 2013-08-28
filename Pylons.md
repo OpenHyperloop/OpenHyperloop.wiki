@@ -13,3 +13,9 @@ Also, I propose making sure the pylons can support the weight of additional tube
 The tubes would be arranged in a 2x2 or 2x3, etc configuration with 2 tubes wide (there and back) and could go as high as possible depending on what the pylons can support.  Since each tube is capable of supporting it's own weight, stacking the tubes will not put extra weight or stress on the tubes at the bottom.
 
 These extra tubes could be added after the original construction is complete.
+
+# Other thoughts
+
+I also thought maybe we could just have a poured concrete base for the pylon that provides a secure foundation and then install a steel truss system above it that connects to the tubes?  The steel truss could be prefab'd offsite and just attached to the concrete base.  Would that create a secure enough system?  Would that be cheaper/better/etc than a steel reinforced poured concrete entire pylon?  Would it be faster to install?  I think it would meet most of the requirements, just not sure of the stability.
+
+Thoughts?
