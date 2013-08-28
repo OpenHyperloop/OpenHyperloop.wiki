@@ -40,7 +40,9 @@ Elon proposed two possible designs for the Hyperloop:
 
 In my analysis, I think it's only worthwhile to pursue option number 2 since it will create a far more versatile Hyperloop system, for only slightly more than the Passenger-only version.  Thus, the focus of this project will be on the Passenger-Car version.
 
-Rebuttal - Yes it's true that option 2 will be a much more versatile design, it instantly increases the slope of the difficulty curve. At this point, looking at the climate (social, political, etc.) if Hyperloop as a proof of concept is to be successful, building the passenger model first is preferable and far more achievable.
+@ninjavwc: Rebuttal - Yes it's true that option 2 will be a much more versatile design, it instantly increases the slope of the difficulty curve. At this point, looking at the climate (social, political, etc.) if Hyperloop as a proof of concept is to be successful, building the passenger model first is preferable and far more achievable.
+
+@OpenHyperloop: Response - Great point!  I am more of a 'go big or go home' person so I figure if we can build option 2, then go for it.  From a technical standpoint, both are feasible and possible with current technology, it just needs to be put together in this unique way.
 
 This wiki will have distilled thoughts and discussions on the Hyperloop and the corresponding GitHub [repository](https://github.com/OpenHyperloop/OpenHyperloop) just be a place for data files, CAD files, sketches, images, etc associated with this project.
 
