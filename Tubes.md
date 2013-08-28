@@ -47,12 +47,14 @@ Also, I think the tubes should have some type of basic ladder structure going ov
 # Comments:
 - We should pin down minimum expected bend radius -> maximum wedge differential.
   Perhaps on Reference Values page?  (jimswen)
+    - My calculations are in the min bend radius of about 0.5 miles (OpenHyperloop).  It actually depends on the length of the pods to ensure that the bend isn't so tight that the pod can't make it through.
 - Very skeptical about a Y-junction in the tube:  the levitation airgap is only 1 millimeter or less.
     - So, either:
        - the car always sits in a trough of circular cross-section, and can't glide across the flat or complex part of a Y, or,
        - the air-bearing legs would need articulation and the feet probably need to adjust to changing curvature, from circular-trough to flat-surface.
     - Also, it sounds so (expletive deleted) risky, running towards the cusp from the lower stem of the Y.
          How can you make absolutely foolproof to go left or right, and never in the middle?   
-    - So I think any line branching requires stopping at a mid-line station, or at least airlocks and greatly slowing. 
-
+    - So I think any line branching requires stopping at a mid-line station, or at least airlocks and greatly slowing.
+    - Thanks for the feedback! I'm not 100% sure about the 'Y' design either. It would primarily be for straight sections so the pod wouldn't be banking and in order to go through the bend section, not the straight section, I was envisioning some type of mechanical mechanism in the 'Y' that would guide the pod to the correct area. (OpenHyperloop)
+    - I do admit, it's quite risky, so we may have to stick with transfers at stations, or make 'mini' stations where we want to do a 'Y' (no unloading or loading of passengers). This would require all traffic to slow down into a 'station' that would decide if our pod is destined to route A or route B then move us into the correct output tube. (OpenHyperloop)
 
