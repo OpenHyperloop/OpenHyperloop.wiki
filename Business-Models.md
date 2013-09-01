@@ -54,6 +54,20 @@ Equipment/Maintenance: $16.3m/yr
 
 Total Annual Operational costs: $42m/yr
 
+### Cost comparison
+
+[Wikipedia](http://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit): "In 2005, BART required nearly $300 million in funds after fares. About 37% of the costs went to maintenance, 29% to actual transportation operations, 24% to general administration, 8% to police services, and 4% to construction and engineering. "
+
+Considering the following differences:
+
+    Metric           BART          Hyperloop     Difference
+    Miles of track   107miles      350miles       3x more
+    Vehicles         670           120max         5x less
+    Stations         44            2              20x less
+    Op Costs         $300m         $50m           6x less
+
+I think it's reasonable to expect a doubling of estimated costs, so we can assume a $100m/yr operating costs.
+
 ## Option A
 
 This idea would probably be the best thing to happen to the country since the creation of the Eisenhower Interstate system, which means it has an exactly 0% chance of ever happening.  It would be a $0.10/gallon federal tax added which would generate an estimated $20b/yr which would allow the construction of 500-1000 miles of Hyperloop every year.  Individuals would be able to ride the Hyperloop for free and the operating costs would be met via advertising, charging for freight, and charging for cars.  The advertising would be in the pods, stations and the ability to name a station similar to sports stadiums.
@@ -136,8 +150,8 @@ Other (same as above): $200m/yr
 
 Total Revenues: $693m/yr
 
-\- Operating Expenses: $50m/yr
+\- Operating Expenses: $100m/yr
 
-= Net Profit: $643m/yr
+= Net Profit: $593m/yr
 
-Time to payoff $10b = $10,000m / $643m/yr = 15.5yrs (assuming no interest on the investment)
+Time to payoff $10b = $10,000m / $593m/yr = 16.8yrs (assuming no interest on the investment)
