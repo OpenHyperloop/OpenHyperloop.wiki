@@ -50,13 +50,13 @@ This wiki will have distilled thoughts and discussions on the Hyperloop and the 
 
 A nationwide subway (Hyperloop) system connecting major cities at first (and then minor cities).
 
-Elon originally proposed that this mode of transit would only make sense for less than 1000 miles before supersonic travel made more sense.  I disagree.  I believe the inflection point is closer to 4000 miles since air travel requires arriving at the airport at least 2-3 hours ahead of time (sorry Elon, we don't all have private jets we can just drive up and hop on).
+Elon originally proposed that this mode of transit would only make sense for less than 1000 miles before supersonic travel made more sense.  I disagree.  I believe the inflection point is closer to 4000 miles since air travel requires arriving at the airport at least 2-3 hours ahead of time (sorry Elon, we don't all have private jets we can just drive up and hop on). Airplanes also need to be filled up to capacity, and depart only on set intervals, usually several hours apart. Whereas Hyperloop pods would operate almost continuously with intervals ranging from several minutes or upon request.
 
 Consider:
 
-1. NY to LA via Hyperloop would be about 4hrs with no weather delays, no needing to get to the terminal 2-3 hours in advance, no waiting in lines to check luggage, etc.  This is also a sustainable means of transit since it runs entirely on solar.
+1. NY to LA via Hyperloop would be about 4hrs with no weather delays, no needing to get to the terminal 2-3 hours in advance, no waiting in lines to check luggage, etc.  This is also a sustainable means of transit since it runs entirely on solar. Furthermore, a pod would depart every x minutes.
 
-2. NY to LA via Mach 2 aircraft would take about 2hrs (wheels up to wheels down), but just having to get to the airport 2hrs ahead of time would negate that advantage leaving you still needing to plan on 4hrs for the entire trip, and maybe even more if you have to park your car far away and shuttle to the airport terminal.  Also, this trip would be subject to weather delays and burn tons (literally) of fossil fuels.
+2. NY to LA via Mach 2 aircraft would take about 2hrs (wheels up to wheels down), but just having to get to the airport 2hrs ahead of its scheduled time would negate that advantage leaving you still needing to plan on 4hrs for the entire trip, and maybe even more if you have to park your car far away and shuttle to the airport terminal.  Also, this trip would be subject to weather delays and burn tons (literally) of fossil fuels.
 
 # Why Open Source?
 
