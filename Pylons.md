@@ -16,7 +16,7 @@ These extra tubes could be added after the original construction is complete.
 
 # Other thoughts
 
-I also thought maybe we could just have a poured concrete base for the pylon that provides a secure foundation and then install a steel truss system above it that connects to the tubes?  The steel truss could be prefab'd offsite and just attached to the concrete base.  Would that create a secure enough system?  Would that be cheaper/better/etc than a steel reinforced poured concrete entire pylon?  Would it be faster to install?  I think it would meet most of the requirements, just not sure of the stability.
+****I also thought maybe we could just have a poured concrete base for the pylon that provides a secure foundation and then install a steel truss system above it that connects to the tubes?  The steel truss could be prefab'd offsite and just attached to the concrete base.  Would that create a secure enough system?  Would that be cheaper/better/etc than a steel reinforced poured concrete entire pylon?  Would it be faster to install?  I think it would meet most of the requirements, just not sure of the stability.****
 ----------------------------------------------------------------------------------------------------------------
 
 Pranav Jain - Another idea I had about the pylons is that since we cannot have the actual tube go up and down every single hill/mountain or other object in the way, we could keep the pylons at a fixed height above sea level. This would mean that even if the roads and mountains are changing elevation, we modify the pylon height so that it the tube will be at a level height.
