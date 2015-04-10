@@ -61,6 +61,8 @@ The cross-section of the tube would be (pi*(d+2*t)/2-pi*d/2), where d is the inn
 t=1cm, mass = 252 kg/m
 t=3cm, mass = 377 kg/m - 50ft section weighing 5749 kg
 
+It might be possible to guess at material+transport costs based on this calculation.
+
 I am sceptical about splitting the tube into two sections down the middle. It seems structurally difficult to build and difficult to seal.
 
 
