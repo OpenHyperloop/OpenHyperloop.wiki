@@ -16,6 +16,10 @@ These extra tubes could be added after the original construction is complete.
 
 # Other thoughts
 
+#########Witnaaay - Mounting a third tube would be a good idea, so that we could take one down for maintenance without shutting down the entire hyperloop system. On hot days the entire tube system would expand, so we should consider a 'soft' dock, between tubes and also perhaps between tubes and pylon. Similarly, a steel/iron pipe would get very warm on a hot day so we would want to shade it. 
+
+In event of an emergency we need to be able to evacuate the tube quickly. Every few tubes we would want an emergency exit and a scaffolding to allow quick egress.
+
 #########Pranav Jain - Another idea I had about the pylons is that since we cannot have the actual tube go up and down every single hill/mountain or other object in the way, we could keep the pylons at a fixed height above sea level. This would mean that even if the roads and mountains are changing elevation, we modify the pylon height so that it the tube will be at a level height.Some problems with this idea is that it might cause some problems when the elevation is to rapid and might cause some outrageously tall pylons. This might work for a hilly area, but if we need to deal with a really big mountain, then I would recommend slowly changing the tubes height (relative to sea level) slowly over hundreds of miles. These are just my ideas on how to solve some problems that I saw when designing the route for Hyperloop from LA to SF. 
 ----------------------------------------------------------------------------------------------------------------
 
