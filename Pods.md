@@ -6,6 +6,7 @@ Elon originally propose passenger pods that could handle people in a 2x14 config
 
 Since we are designing the larger passenger+car design, we have more width to accommodate more passengers, so I propose a 3x14 seat configuration (with 2 seats on one side and 1 seat on the other and an aisle between them).
 
+
 ## Passenger Interior
 
 The interior cabin of the passenger pods should have a lavatory and snack/drink machines in the back for use by the passengers during transport.
@@ -17,6 +18,8 @@ The standard first class seat pitches and widths are 38" and 21" (respectively, 
 ## Passenger Doors
 
 Elon proposed vertical/wing doors on the pods, however, if there were an emergency evacuation of the pod while still in the tube, these doors would not be able to open.  So I propose using sliding doors on the pods.
+
+Inwardly opening doors are used in aircraft to cope with the high pressure difference between cabin and the outside. For safety reasons, this should be used for hyperloop.
 
 ## Car/Freight Interior
 
