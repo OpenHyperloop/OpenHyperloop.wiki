@@ -54,7 +54,7 @@ The original design had no 'Y' concept in the tubes allowing turn offs or switch
 
 Also, I think the tubes should have some type of basic ladder structure going over the tubes and  a scaffolding structure under the tubes to facilitate maintenance and possible evacuation.
 
-Looking at the tube itself, wikipedia states that OpenMDAO estimate a tube width of 4m would be required (probably internal diameter). Wall thickness requirements are hard to guess, as the dynamic load of the high-speed pod moving through the tube combined with the high pressure around the pod impacting the walls would imply a risk of fatigue failure. Additionally, on such a large structure without any internal supports one would have to worry about buckling. Whatever thickness is settled on, a large safety factor is a must. 
+Looking at the tube itself, wikipedia states that OpenMDAO estimate a tube width of 4m would be required (probably internal diameter). Wall thickness requirements are hard to guess, as the dynamic load of the high-speed pod moving through the tube combined with the high pressure waves around the pod impacting the walls would pose a risk of fatigue failure. Additionally, on such a large structure without any internal supports one would have to worry about buckling. Whatever thickness is settled on, a large safety factor is a must. 
 
 The cross-section of the tube would be (pi*(d+2*t)/2-pi*d/2), where d is the inner diameter and t is wall thickness. Steel has a density of ~8000 kg/m^3 so we can begin to estimate mass. 
 
